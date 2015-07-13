@@ -11,7 +11,7 @@
 - 2. innerHTML을 직접 변경
 
 두가지로 나눌 수 있다. <br>
-remove/append의 경우 tr요소 하나씩 append 하는 것이 아니라 전체 tr요소를 생성하는 HTML 문자열을 만들어 한번에 append 하는 방식을 사용한다. 그리고 innerHTML이 일반적으로는 remove/append 방식보다 빠르지만, 일부분만 다시 그리는 경우에는 전체를 다시 그리는 innerHTML보다 더 빠를 것이라는 가정 하에, remove/append 할 때에 변경되는 부분의 비율을 각각 20%/40%/60%/80% 로 구분해서 각각의 테스트 결과를 비교했다. 
+remove/append의 경우 tr요소 하나씩 append 하는 것이 아니라 전체 tr요소를 생성하는 HTML 문자열을 만들어 한번에 append 하는 방식을 사용한다. 그리고 innerHTML이 일반적으로는 remove/append 방식보다 빠르지만, 일부분만 다시 그리는 경우에는 전체를 다시 그리는 innerHTML보다 더 빠를 것이라는 가정 하에, remove/append 할 때에 변경되는 부분의 비율을 각각 20% / 40% / 60% / 80% 로 구분해서 각각의 테스트 결과를 비교했다. 
 
 ## IE7-9의 innerHTML 문제
 IE7-9의 경우 tbody의 innerHTML이 **readonly** 속성이기 때문에 직접 변경할 수가 없다. 이를 해결하기 위해는 두가지의 방법이 있는데, 첫째로 table의 부모요소의 innerHTML값을 직접 변경하는 방법이다. 이를 위해서는 다음과 같이 table을 포함하는 HTML 문자열을 만들어 주어야 한다.
@@ -49,7 +49,7 @@ _(여기서도 단순화했지만, IE에서는 실제 table태그의 속성들�
 - **remove/append (60%)** - 전체 tr의 60%만 삭제/추가
 - **remove/append (80%)** - 전체 tr의 80%만 삭제/추가
 - **empty/append** - 전체 tr을 삭제/추가
-- **innerHTML** - tbody의 innerHTML을 직접 변경 (IE7-9는 사용불가)
+- **innerHTML** - tbody의 innerHTML을 직접 변경 _(IE7-9는 사용불가)_
 - **innerHTML (wrapper)** - table 부모의 innerHTML을 직접 변경
 - **innerHTML (replace)** - 임시 요소의 innerHTML을 설정한 후 tbody replace
 
@@ -74,10 +74,27 @@ _(Mac과 Windows(VM)의 시스템 환경이 다르므로 환경에 따른 성능
 - IE의 경우 거의 대부분 innerHTML(wrapper 방식 포함)이 가장 빠름
 - 단, IE9는 20%만 remove/append 할 경우 innerHTML 보다 2배가량 빠름
 - OSX 환경(safari & chrome)에서는 20%만 remove/append 할 경우 innerHTML 보다 조금 더 빠름
-- IE7-9에서 innerHTML을 사용할 때 wrapper를 사용하는 방식이 임시요소를 통한 replace보다 2배가량 빠름
 
-결과에 따르면, 거의 대부분의 경우 innerHTML이 빠르며 IE9를 제외하면 remove/append를 통한 성능개선이 거의 없어보인다. <br >
-예상했던 결과와 약간 상이하게 나와서 테이블(td)의 내용을 일반 텍스트가 아닌 input 요소로 변경하고 다시 테스트를 해 보았다.
+결과에 따르면, 거의 대부분의 경우 innerHTML이 빠르며 IE9를 제외하면 remove/append를 통한 성능개선이 아주 조금이거나 없어보인다.<br>
+그리고, IE7-9의 innerHTML 우회 방식에 따른 성능차이는 wrapper를 사용한 방법이 replace 방식에 비해 2배가량 빠른 것으로 나타났다.
 
 ## 2차 측정 결과
+1차 측정 결과가 예상했던 결과와 약간 상이하게 나온 관계로, 테이블(td)의 내용을 일반 텍스트가 아닌 input 요소로 변경하고 다시 테스트를 해 보았다. 
+
+![tr-appending-inputcell](https://cloud.githubusercontent.com/assets/12269489/8643734/a565d3d0-2972-11e5-9340-30c8c883d0f6.png)
+
+- IE7,8에서 20% remove/append가 innerHTML에 비해 약간 더 빠름
+- IE9 이상에서는 innerHTML의 성능이 remove/append 40%와 60%의 사이
+- OSX 환경(safari & chrome)에서는 innerHTML의 성능이 remove/append 60%와 80%의 사이
+
+1차 측정과 비교해 보면, remove/append의 성능이 innerHTML에 비해 상대적으로 높아졌다. table의 셀 내용이 복잡해질수록 전체를 다시 그리는 작업이 더 느려지기 때문이라 판단된다.<br />
+IE7-9의 innerHTML 우회 방식에 따른 성능차이는 1차와 동일했다.
+
+## 결론
+
+1. IE7-9의 경우 innerHTML을 바로 사용할 수 없어서 우회하는 방법을 사용해야 하는데, 테스트 결과 **table 상위요소의 innerHTML을 직접 변경하는 방식이 다른 방식에 비해 현저하게 빠름**을 알 수 있다. 이 방법을 사용할 경우 코드의 많은 부분이 추가/수정되어야 하지만_(이벤트 위임처리 변경, DOM요소 참조 갱신, 부모 View 객체에 영향 등)_, 그 부분을 감안하더라도 성능을 위해 **수정할 가치가 있다고 판단**된다.
+
+2. 테이블의 Cell 내용에 따라 (일반 텍스트 or Input 요소) 결과가 다르기 때문에, (주로 어떤 타입의 셀을 얼마나 사용하는지) **사용 실태를 알아보고 적절한 비율을 찾을 필요**가 있어 보인다. 만약 일반 텍스트로 된 셀을 주로 사용한다면 굳이 remove/append 처리를 하지 않고 innerHTML을 통해서만 렌더링하도록 하고, input 요소로 된 셀을 많이 사용한다면 특정 비율 (40%정도) 이상의 변경이 있을 때에만 innerHTML을 사용하는 식으로 조정하도록 한다.
+
+3. (추가) 만약 input 요소의 사용이 많고, 이 부분이 성능에 차지하는 비율이 크다고 판명된다면 Input 태그를 처음부터 렌더링하지 않고, Focus 되었을 때만 그려주는 방식으로 변경해서 성능을 개선할 수 있을 것 같다.
 
