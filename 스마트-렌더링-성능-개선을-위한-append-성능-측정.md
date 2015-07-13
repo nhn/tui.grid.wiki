@@ -45,7 +45,7 @@ _(여기서도 단순화했지만, IE에서는 실제 table태그의 속성들�
 - **remove/append (40%)** - 전체 tr의 40%만 삭제/추가
 - **remove/append (60%)** - 전체 tr의 60%만 삭제/추가
 - **remove/append (80%)** - 전체 tr의 80%만 삭제/추가
-- **empty/append ** - 전체 tr을 삭제/추가
+- **empty/append** - 전체 tr을 삭제/추가
 - **innerHTML** - tbody의 innerHTML을 직접 변경 (IE7-9는 사용불가)
 - **innerHTML (wrapper)** - table 부모의 innerHTML을 직접 변경
 - **innerHTML (replace)** - 임시 요소의 innerHTML을 설정한 후 tbody replace
