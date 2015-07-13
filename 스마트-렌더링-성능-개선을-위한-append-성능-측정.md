@@ -39,7 +39,10 @@ _(여기서도 단순화했지만, IE에서는 실제 table태그의 속성들�
 
 ## 측정 방식
 
-위의 요소들을 고려하여 정리된 테스트 케이스들은 다음과 같다.
+열(td)의 개수가 10개, 행(tr)의 개수가 50개인 테이블을 생성한 후, 100번을 다시 그려 수행에 걸린 시간을 기록한다. (내부적으로 캐쉬를 통한 성능개선이 일어나는 것을 방지하기 위해 5000개의 행에 대한 HTML 문자열을 랜덤하게 미리 생성한 후, 순차적으로 50개씩 사용한다.) <br />
+각각의 케이스별로 10번씩 수행한 후, 평균값을 계산한다.
+
+테스트 케이스의 목록은 다음과 같다.
 
 - **remove/append (20%)** - 전체 tr의 20%만 삭제/추가
 - **remove/append (40%)** - 전체 tr의 40%만 삭제/추가
@@ -50,9 +53,31 @@ _(여기서도 단순화했지만, IE에서는 실제 table태그의 속성들�
 - **innerHTML (wrapper)** - table 부모의 innerHTML을 직접 변경
 - **innerHTML (replace)** - 임시 요소의 innerHTML을 설정한 후 tbody replace
 
-열(td)의 개수가 10개, 행(tr)의 개수가 50개인 테이블을 생성한 후, 100번을 다시 그려 수행에 걸린 시간을 기록한다. (내부적으로 캐쉬를 통한 성능개선이 일어나는 것을 방지하기 위해 5000개의 행에 대한 HTML 문자열을 랜덤하게 미리 생성한 후, 순차적으로 50개씩 사용한다.) <br />
-각각의 케이스별로 10번씩 수행한 후, 평균값을 계산한다.
+테스트 브라우저/OS의 목록과 테스트 환경은 다음과 같다.
+- HP Compaq Elite 8300 Convertible Minitower (VM)
+  - IE 7 - Windows XP
+  - IE 8 - Windows XP
+  - IE 9 - Windows 7
+  - IE 10 - Windows 7
+  - IE 11 - Windows 7
+  - Chrome 43 - Windows 7 
+- MacBook Pro Retina
+  - Safari 8
+  - Chrome 43
+
+_(Mac과 Windows(VM)의 시스템 환경이 다르므로 환경에 따른 성능차이는 고려대상이 아님)_
 
 
+## 1차 측정 결과
+![tr appending-textcell](https://cloud.githubusercontent.com/assets/12269489/8642300/e344dc34-295c-11e5-8823-5349db90eb8b.png)
 
+- IE의 경우 거의 대부분 innerHTML(wrapper 방식 포함)이 가장 빠름
+- 단, IE9는 20%만 remove/append 할 경우 innerHTML 보다 2배가량 빠름
+- OSX 환경(safari & chrome)에서는 20%만 remove/append 할 경우 innerHTML 보다 조금 더 빠름
+- IE7-9에서 innerHTML을 사용할 때 wrapper를 사용하는 방식이 임시요소를 통한 replace보다 2배가량 빠름
+
+결과에 따르면, 거의 대부분의 경우 innerHTML이 빠르며 IE9를 제외하면 remove/append를 통한 성능개선이 거의 없어보인다. <br >
+예상했던 결과와 약간 상이하게 나와서 테이블(td)의 내용을 일반 텍스트가 아닌 input 요소로 변경하고 다시 테스트를 해 보았다.
+
+## 2차 측정 결과
 
