@@ -1,0 +1,70 @@
+## 1.0.3
+(2015.08.27)
+### Changed
+- Improved resizing method
+- Focus on the input element automatically when inputting characters on the parent cell
+
+### New
+- Added `setSize()` method
+- Added `inputEvents` option to `columnModelList.editOption`
+- Added `dblclickCell` event to `on()` method
+- Added `readyForKeyControl()` method
+- Added callback function as a second parameter to `setRowList()` method
+
+### Fixed
+- Reduced width when using `fixedColumnIndex`
+- Duplicate value on `getModifiedRowList()`
+- `setValue()` Doesn't work correctly somtimes
+- Error when pressing the key with no focused cell
+- Position of the selection layer 1px lower than expected
+- `onChange` event not triggered when pressing 'Enter' key on IE
+- Unable to click an select box on IE
+- Distorted layout when making a selection on IE
+- The height of focused row expands on IE
+- Double click event not triggered sometimes on IE7, IE8
+
+
+## 1.0.2
+(2015.07.30)
+
+### Changed
+- Improved smart rendering preformance
+
+### New
+- Added `converter` to `columnModelList.editOption`  
+- Added `beforeContent`, `afterContent` to `columnModelList.editOption`
+- Added `isFixedWidth` to `columnModelList` option
+- Added `appendRow()` method
+- Added `removeRow()` method
+- Added `selectRow` event to `on()` method
+- Added `refreshLayout()` method
+- Added `setDisplayRowCount()` method
+- Added `getIndexOfRow()` method
+
+### Fixed
+- Duplicate `rowKey` when appending row after removing
+- No data in the handler function of `on()` method
+- Throws error when removing rows that have a rowSpan data
+- Scrolls to top when finishing edit mode of the `text-convertible` cell
+
+
+## 1.0.1 
+(2015.06.25)
+### New
+- Added `clickCell`, `mouseoverCell`, `mouseoutCell` events to `on()` method
+- Added a `removeCheckedRow()` method
+- Added `isSortable`, `useClientSort` options when creating a new instance
+- Added `sortColumn`, `sortAscending` parameters to server reqeust
+
+### Fixed
+- Distorted layout on IE7
+- Unable to select the texts in the input element on IE
+- Infinite loop in the `changeAfterCallback`
+- Duplicate call `changeAfterCallback`
+- Unable to click an input element of the `text-convertible` cell.
+- Clipping text when using `afterText` option
+
+
+## 1.0.0
+(2015.05.29)
+- First Official Release
