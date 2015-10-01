@@ -1,3 +1,27 @@
+## 1.0.4
+(2015.10.01)
+### Changed
+- Applied gulp and browserify
+- Applied CSS-preprocessor (stylus)
+- Combined and refined image files
+- Activated `Excel download` buttons
+- `addon/net` can be created without form element
+- Add new lines when pasting data at the end
+- Refined protocol to sync data with server 
+
+### New
+- Added `singleClickEdit` option 
+- Added `emptyMessage` option
+- Added `setPerPage()` method to `addon/net` module
+
+### Fixed
+- Rendering error in IE compatibility mode
+- Unexpected change of ScrollTop in IE7
+- `removeCellClassName()` not working
+- `removeRow()` with `keepRowSpanData` option error
+- `Tab` key removes the current input data
+
+
 ## 1.0.3
 (2015.08.27)
 ### Changed
