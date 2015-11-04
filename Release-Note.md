@@ -2,7 +2,7 @@
 (2015.11.03)
 ### Changed
 - Changed namespace from `ne` to `tui`
-- Separated Meta-column (_button, _number) from Data-Column
+- Separated **Meta-column** (`_button`, `_number`) from **Data-Column** (normal column)
 - Column-indexes now excludes Meta-columns and includes only Data-columns
 - Replaced `columnFixIndex` option with `columnFixCount`
 - Replaced `setColumnFixIndex()` method with `setColumnFixCount()`
