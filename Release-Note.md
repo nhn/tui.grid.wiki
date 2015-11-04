@@ -16,7 +16,7 @@
 - Mouse-wheel doesn't work on the scrollbar area
 - Scrollbar doesn't work in IE11 for Windows 10
 - `addRowClassName()`, `removeRowClassName()` doesn't work
-- Incorrect layout with Bootstrap
+- Incorrect layout with Bootstrap css
 - Unable to move a cursor by clicking the point when using `singleClickEdit` option
 
 ## 1.0.4
