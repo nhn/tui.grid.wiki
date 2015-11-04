@@ -9,7 +9,7 @@
 - Excel-Download buttons in the toolbar area will be hidden if there's no matching API registered in the `Net` Addon.
 
 ### New
-- Added `showColumn()` and `hideColumn() method
+- Added `showColumn()` and `hideColumn()` method
 
 ### Fixed
 - Unexpected change of ScrollTop in IE7 (recurrence)
