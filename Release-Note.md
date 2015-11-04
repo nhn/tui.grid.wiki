@@ -1,3 +1,24 @@
+## 1.1.0
+(2015.11.03)
+### Changed
+- Changed namespace from "ne" to "tui"
+- Separated Meta-column (_button, _number) from Data-Column
+- Column-indexes now excludes Meta-columns and includes only Data-columns
+- Replaced `columnFixIndex` option with `columnFixCount`
+- Replaced `setColumnFixIndex()` method with `setColumnFixCount()`
+- Excel-Download buttons in the toolbar area will be hidden if there's no matching API registered in the `Net` Addon.
+
+### New
+- Added `showColumn()` and `hideColumn() method
+
+### Fixed
+- Unexpected change of ScrollTop in IE7 (recurrence)
+- Mouse-wheel doesn't work on the scrollbar area
+- Scrollbar doesn't work in IE11 for Windows 10
+- `addRowClassName()`, `removeRowClassName()` doesn't work
+- Incorrect layout with Bootstrap
+- Unable to move a cursor by clicking the point when using `singleClickEdit` option
+
 ## 1.0.4
 (2015.10.01)
 ### Changed
@@ -17,7 +38,7 @@
 ### Fixed
 - Rendering error in IE compatibility mode
 - Unexpected change of ScrollTop in IE7
-- `removeCellClassName()` not working
+- `removeCellClassName()` doesn't work
 - `removeRow()` with `keepRowSpanData` option error
 - `Tab` key removes the current input data
 
