@@ -40,9 +40,9 @@ You need to include the CSS file, as well.
 
 There's one more thing to do. Toast-UI Grid uses two images to display a loading-indicator and icons - `ani_loading.gif` and `icons.gif`. In the css file, paths of these images are specified with relative path `../images/`. So, if you placed the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
 
-## Create a instance
+## Create an instance
 
-To use a Toast-UI Grid, you should create a instance of `tui.Grid` like following example.
+To use a **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like following example.
 
 ```javascript
 var grid = new tui.Grid({
