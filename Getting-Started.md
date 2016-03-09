@@ -1,0 +1,143 @@
+## Download files
+
+The recommended way to download Toast-UI Grid as a package is through [bower](http://bower.io), which is package manager for the front-end. If you've installed the *bower*, run this command in the directory of you project.
+
+```
+bower install tui-grid
+```
+
+This downloads all necessary files for the Toast-UI Grid, including all dependencies.
+
+You can also download these files manually at the [Github Code page](https://github.com/nhnent/tui.grid/tree/master/dist). But if you do so, you have to download all dependencies below manually.
+
+- jquery ~1.8.3
+- jquery-json ~2.5.1
+- underscore >= 1.5.0
+- backbone ~1.1.2
+- tui-code-snippet ~1.0.2
+- tui-component-pagination ~1.0.0 *(Optional. Required if you use pagination)*
+
+
+## Include files
+
+Now you can include the script files to your html page. If you downloaded files through *bower*, they will be in the `bower_components` directory.
+
+```html
+<script src="bower_components/jquery/jquery.js"></script>
+<script src="bower_components/jquery-json/dist/jquery.json.min.js"></script>
+<script src="bower_components/underscore/underscore.js"></script>
+<script src="bower_components/backbone/backbone.js"></script>
+<script src="bower_components/tui-code-snippet/code-snippet.js"></script>
+<script src="bower_components/tui-component-pagination/pagination.js"></script>
+<script src="bower_components/tui-grid/dist/grid.js"></script>
+```
+
+You need to include the CSS file, as well.
+
+```html
+<link rel="stylesheet" type="text/css" href="bower_components/tui-grid/dist/grid.css" />
+```
+
+There's one more thing to do. Toast-UI Grid uses two images to display a loading-indicator and icons - `ani_loading.gif` and `icons.gif`. In the css file, paths of these images are specified with relative path `../images/`. So, if you placed the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
+
+## Create a instance
+
+To use a Toast-UI Grid, you should create a instance of `tui.Grid` like following example.
+
+```javascript
+var grid = new tui.Grid({
+    el: $('#wrapper'), // only required. other options are optional
+    selectType: 'checkbox',
+    displayRowCount: 5,
+    headerHeight: 50,
+    rowHeight: 35,
+    toolbar: null
+});
+```
+
+The `tui.Grid` class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must be exist when creating the instance.
+
+Another options like `selectType`, `displayRowCount` are optional and you can find more options with description at the [API page](https://nhnent.github.io/tui.grid/api).
+
+## Define column models
+
+Before you add data to the Grid, you need to define column models which specifies the schema of data. You can use `setColumnModelList()` method to define them, like following example.
+
+```javascript
+grid.setColumnModelList([
+    {
+        title: 'ID',
+        columnName: 'id'
+    },
+    {
+        title: 'CITY',
+        columnName: 'city',
+        editOption: {
+            type: 'text'    
+        }    
+    },
+    {
+        title: 'COUNTRY',
+        columnName: 'country',
+        editOption: {
+            type: 'text'    
+        }
+    }
+]);
+```
+
+The `setColumnModelList()` method receives an array as a parameter, in which each element specifies a column definition.
+The `columnName` property is only required, and it's used as a key of row data. The string value defined as a `title` property is shown in the column header. It's optional, but it would be better to set it because nothing will be shown in the column header without this value.
+You can specify the input type of the column using `editOption.type` property. If not specified, the type will be a `normal`, which is plain text and not editable. The `text` type uses a `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as a `editOption.type`. In addition, there's another options which can be used as a property of a `editOption`. You can see the details about `editOption` at the [API page](https://nhnent.github.io/tui.grid/api).
+
+You can also define the column models with a `columnModelList` option when creating a `tui.Grid` instance.
+
+```javascript
+var grid = new tui.Grid({
+    el: $('#wrapper'),
+    columnModelList: [
+        // ... same array as above example
+    ],
+    // another options ...
+});
+```
+
+## Set data
+
+Finally, you can set your data to the Grid using `setRowList()` method.
+
+```javascript
+grid.setRowList([
+    {
+        id: '10012',
+        city: 'Seoul',
+        country: 'South Korea'
+    },
+    {
+        id: '10013',
+        city: 'Tokyo',
+        country: 'Japan'    
+    },
+    {
+        id: '10014',
+        city: 'London',
+        country: 'England'
+    },
+    {
+        id: '10015',
+        city: 'Ljubljana',
+        country: 'Slovenia'
+    },
+    {
+        id: '10016',
+        city: 'Reykjavik',
+        country: 'Iceland'
+    }
+]);
+```
+
+The `setRowList()` method receives an array as a parameter, in which each element specifies a row data. The row data is just a plain object. You can see that the properties of each row data matches the `columnName` properties of the column models specified above.
+
+Now you can see the table representation of your data on your screen.
+
+![First grid example](https://cloud.githubusercontent.com/assets/12269489/13629114/2d2469ee-e61a-11e5-9aaa-fdcce5d428c0.png)
