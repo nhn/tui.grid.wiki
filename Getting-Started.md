@@ -8,7 +8,7 @@ bower install tui-grid
 
 This downloads all necessary files for the **Toast-UI Grid**, including all dependencies.
 
-You can also download these files manually at the [Github Code page](https://github.com/nhnent/tui.grid/tree/master/dist). But if you do so, you have to download all dependencies below manually.
+You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But if you do so, you have to download all dependencies below manually.
 
 - jquery ~1.8.3
 - jquery-json ~2.5.1
