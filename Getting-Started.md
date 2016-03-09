@@ -1,12 +1,12 @@
 ## Download files
 
-The recommended way to download Toast-UI Grid as a package is through [bower](http://bower.io), which is package manager for the front-end. If you've installed the *bower*, run this command in the directory of you project.
+The recommended way to download **Toast-UI Grid** as a package is through [bower](http://bower.io), which is package manager for the front-end. If you've installed the *bower*, run this command in the directory of you project.
 
 ```
 bower install tui-grid
 ```
 
-This downloads all necessary files for the Toast-UI Grid, including all dependencies.
+This downloads all necessary files for the **Toast-UI Grid**, including all dependencies.
 
 You can also download these files manually at the [Github Code page](https://github.com/nhnent/tui.grid/tree/master/dist). But if you do so, you have to download all dependencies below manually.
 
