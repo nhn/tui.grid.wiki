@@ -1,5 +1,3 @@
-Binding to remote data
-
 ## Net add-on
 
 In general, Toast-UI Grid is working on the front-end environment using local data. However, you can also bind remote data using  'Net' add-on. To use it, call `use` method like example below.
@@ -111,7 +109,7 @@ If you call `request()` method, the Net sends the request with a changed data. T
 ```
 updateList=[{"c1":"data1-1","c2":"data1-2,"rowKey":1},{"c1":"data2-1","c2":data2-2,"rowKey":2}]
 ```
-(In real case, the data will be URL-Encoded)
+(In the real case, the data will be URL-Encoded)
 
 Another APIs uses the same type of the data with a different parameter name. The `craeteDate` uses **createList**, and the `deleteData` uses **deleteList** as a name of parameter. In the case of `modifyData`, names of the parameter includes **createList**, **updateList**, **deleteList**.
 
@@ -151,7 +149,7 @@ grid.on('beforeRequest', function(data) {
 });
 ```
 
-## Download-excel button
+## Download-excel buttons
 
 There are 'Download-excel' and 'Download-excel-all' buttons at the control panel which is at the bottom of the Grid. This buttons doesn't work unless the corresponding API exists in the Net.
 
