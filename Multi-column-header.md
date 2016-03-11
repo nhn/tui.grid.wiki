@@ -25,8 +25,8 @@ var grid = new tui.Grid({
     ],
     columnMerge: [
         {
-            title: 'col1 + col2'
-            columnName: 'parent1'
+            title: 'col1 + col2',
+            columnName: 'parent1',
             columnNameList: ['col1', 'col2']            
         },
         {
