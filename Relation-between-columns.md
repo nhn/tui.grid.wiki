@@ -6,7 +6,7 @@ A relation has a `columnList` property to specify the list of target columns. It
 
 Every callback functions receive two parameters - `value` and `rowData`. The `value` parameter is a value of the current (changing) cell. The `rowData` parameter is a object that contains the all value of the row in which the current cell is located.
 
-### `isEditable`
+### isEditable
 
 The `isEditable` callback function determines the `editable` state of the target columns. If it returns `true`, the cells in the target columns will be editable. Otherwise, the cells will be not editable.
 
@@ -38,13 +38,13 @@ grid.setColumnModelList([
 In the example above, 'col1' column has a `relationList` option and target columns are 'col2' and 'col2'. If the value of a cell in 'col1' column is changed to '1', the cells in the same row and column 'col2' or 'col3' will be changed to not editable.
 
 
-### `isDisabled`
+### isDisabled
 
 The `isDisabled` callback function determines the `disabled` state of the target columns. If it returns `true`, the cells in the target column will be disabled. Otherwise, the cells will be not disabled.
 
 The form of the callback function is same with that of `isEditable`.
 
-### `optionListChange`
+### optionListChange
 
 The `optionListChange` callback function determines the options list of the target columns. It can only be used for list type columns like `checkbox`, `radio`, `select`. It returns an array of list options, which has a same form with that of `editOption.list`. Whenever the return value  of the callback function is changed, the option list of the cells in the target columns will be changed to it.
 
