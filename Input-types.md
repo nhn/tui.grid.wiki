@@ -1,6 +1,6 @@
 ## Using `editOption.type`
 
-In Toast-UI Grid, various input types can be used to present cell data. You can specify it with the `editOption.type` option of `columnModelList`.
+In the Toast-UI Grid, various input types can be used to present cell data. You can specify it with the `editOption.type` option of `columnModelList`.
 
 ```javascript
 var grid = new tui.Grid({
@@ -24,9 +24,9 @@ var grid = new tui.Grid({
 });
 ```
 
-Available types are in the following list.
+Available types are in the following list:
 
-- **normal** : Plain text (Not editable)
+- **normal** : Plain text (not editable)
 - **text** : Text input (`input[type=text]`)
 - **text-password** : Password input (`input[type=password]`)
 - **checkbox** : Check box (`input[type=checkbox]`)
@@ -36,7 +36,7 @@ Available types are in the following list.
 
 ## Using `editOption.list`
 
-To use `checkbox`, `radio`, `select` types, you need to set list options using `editOption.list` option.
+To use the `checkbox`, `radio`, and `select` types, you need to set list options using the `editOption.list` option.
 
 ```javascript
 columnModelList: [
@@ -58,14 +58,14 @@ columnModelList: [
 ]
 ```
 
-The `editOption.list` is an array, in which each element has a `text` and `value` property. The `text` property will be shown as a label of the item, and the `value` property will be used as a value of the cell.
+The `editOption.list` is an array, in which each element has the `text` and the `value` property. The `text` property will be shown as a label of the item, and the `value` property will be used as a value of the cell.
 
 
-## Value of `checkbox` type
+## Value of `checkbox` Type
 
-Unlike other types, `checkbox` type uses multiple values. When you check multiple checkboxes, the value of the cell will be the concatenated string of all checked values separated with comma. For example, if the model of the 'browser' column is like the sample above and the boxes of 'IE 9', 'Firefox' and 'Chrome' are checked, the value of the cell should be `'1,4,5'`.
+Unlike other types, the `checkbox` type uses multiple values. When you check multiple checkboxes, the value of the cell will be the concatenated string of all checked values separated with comma. For example, if the model of the 'browser' column is like the sample above and the boxes of 'IE 9', 'Firefox' and 'Chrome' are checked, the value of the cell should be `'1,4,5'`.
 
 
-## Sample page
+## Sample Page
 
-You can see the sample using various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
+You can see the sample which uses various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
