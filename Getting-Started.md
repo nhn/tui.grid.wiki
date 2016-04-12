@@ -1,6 +1,6 @@
-## Download files
+## Downloading Files
 
-The recommended way to download **Toast-UI Grid** as a package is through [bower](http://bower.io), which is package manager for the front-end. If you've installed the *bower*, run this command in the directory of you project.
+The recommended way to download the **Toast-UI Grid** as a package is through the [bower](http://bower.io), which is a package manager for the front-end. If you've installed the *bower*, run this command in the directory of your project.
 
 ```
 bower install tui-grid
@@ -8,7 +8,7 @@ bower install tui-grid
 
 This downloads all necessary files for the **Toast-UI Grid**, including all dependencies.
 
-You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But if you do so, you have to download all dependencies below manually.
+You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But you have to download all dependencies below manually as well.
 
 - jquery ~1.8.3
 - jquery-json ~2.5.1
@@ -18,9 +18,9 @@ You can also download these files manually at the [dist directory](https://githu
 - tui-component-pagination ~1.0.0 *(Optional. Required if you use pagination)*
 
 
-## Include files
+## Including Files
 
-Now you can include the script files to your html page. If you downloaded files through *bower*, they will be in the `bower_components` directory.
+Now you can include the script files to your html page. If you download files through the *bower*, they will be in the `bower_components` directory.
 
 ```html
 <script src="bower_components/jquery/jquery.js"></script>
@@ -32,17 +32,17 @@ Now you can include the script files to your html page. If you downloaded files 
 <script src="bower_components/tui-grid/dist/grid.js"></script>
 ```
 
-You need to include the CSS file, as well.
+You need to include the CSS file as well.
 
 ```html
 <link rel="stylesheet" type="text/css" href="bower_components/tui-grid/dist/grid.css" />
 ```
 
-There's one more thing to do. Toast-UI Grid uses two images to display a loading-indicator and icons - `ani_loading.gif` and `icons.gif`. In the css file, paths of these images are specified with relative path `../images/`. So, if you placed the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
+There is one more thing to do. The Toast-UI Grid uses two images to display a loading-indicator and icons, `ani_loading.gif` and `icons.gif` respectively. In the CSS file, paths of these images are specified with the relative path `../images/`. If you place the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
 
-## Create an instance
+## Creating an Instance
 
-To use a **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like following example.
+To use the **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like example below.
 
 ```javascript
 var grid = new tui.Grid({
