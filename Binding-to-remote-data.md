@@ -122,7 +122,7 @@ The response data from the remote server, which is also a JSON string, should be
 }
 ```
 
-The `data` property is optional. You can use it if you want to send a data as a result from the remote server. If an error occurred, the `result` property should be `false`, and the `message` property is required to pass an error message to the client.
+The `data` property is optional. You can use it if you want to send data from the remote server as a result. If an error is occurred, the `result` property should be `false`, and the `message` property is required to pass an error message to the client.
 
 ```json
 {
@@ -131,9 +131,9 @@ The `data` property is optional. You can use it if you want to send a data as a 
 }
 ```
 
-## Using callback
+## Using Callback
 
-You can register callback functions for each state of the process using `on()` method of a grid instance. List of available events is like below.
+You can register callback functions for each state of the process using the `on()` method of a grid instance. List of available events is below:
 
 ```javascript
 grid.on('beforeRequest', function(data) {
@@ -149,9 +149,9 @@ grid.on('beforeRequest', function(data) {
 });
 ```
 
-## Download-excel buttons
+## Download-Excel Buttons
 
-There are 'Download-excel' and 'Download-excel-all' buttons at the control panel which is at the bottom of the Grid. This buttons doesn't work unless the corresponding API exists in the Net.
+There are 'Download-excel' and 'Download-excel-all' buttons at the control panel which is at the bottom of the Grid. These buttons don't work unless the corresponding API exists in the Net.
 
 ```javascript
 grid.use('Net', {
@@ -164,4 +164,4 @@ grid.use('Net', {
 });
 ```
 
-Now, if you click the button and the server implements the feature, the browser will start to download the data as an excel file. The request protocol is same with protocol of `readData`. However, in the case of `downloadExcelAll` API, `page` and `perPage` parameter will be excluded.
+If you click a button, and if the server already implemented the feature, then the browser will start to download the data as an excel file. The request protocol is the same with the protocol of `readData`. However, in the case of `downloadExcelAll` API, the `page` and the `perPage` parameter will be excluded.
