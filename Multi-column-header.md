@@ -1,8 +1,8 @@
-## Using `columnMerge`
+## Using the `columnMerge`
 
-Toast-UI Grid allows you to group columns under a parent column header. Using the `columnMerge` option, you can build a tree-like structure where one or more columns can be grouped together by a parent header. The parent header can also be a child of another parent header.
+The Toast-UI Grid allows you to group columns under a parent column header. Using the `columnMerge` option, you can build a tree-like structure, where one or more columns can be grouped together by a parent header. The parent header can also be a child of another parent header.
 
-The `columnMerge` option is an array, in which each element specifies a parent column. Similar to normal columns, the parent column has  `columnName` and `title` properties. But you can specify child columns with `columnNameList` property.
+The `columnMerge` option is an array, in which each element specifies a parent column. Similar to normal columns, the parent column has the `columnName` and the `title` properties. But you can specify child columns with the `columnNameList` property.
 
 Let's see the example below.
 
@@ -38,12 +38,12 @@ var grid = new tui.Grid({
 });
 ```
 
-Now, the `parent1' column is the parent of the `col1` and `col2` column. And you can see that the `parent1` column is also a child of another column `parent2` which contains `col3` column also.
+Now, the `parent1` column is the parent of the `col1` and `col2`. And you can see that the `parent1` column is also a child of another column `parent2`, which contains `col3` also.
 
-The result of the sample code looks like this.
+The result of the sample code looks like this:
 
 ![The result of the sample code](https://cloud.githubusercontent.com/assets/12269489/13692635/bcebcdd4-e786-11e5-8b18-437185c52745.png)
 
-## Sample page
+## Sample Page
 
-You can see the sample using more complexed column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
+You can see the sample that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
