@@ -8,18 +8,18 @@ There are three built-in presets in the Toast-UI Grid - **default**, **striped**
 tui.Grid.applyTheme('striped');
 ```
 
-Using the **striped** preset adds zebra-striping to the table. Now the grid will looks like below. 
+Using the **striped** preset adds zebra-striping to the table. The result will looks like below. 
 
 
 
 
-If you want more clean and basic style, use the **clean** preset. It has a very simple design, like below.
+If you want more clean and basic style, use the **clean** preset. It has a very simple design like below.
 
 
 
 
 
-If you don't apply any preset, the **default** will be applied. 
+If you don't apply any preset, the **default** preset will be applied. 
 
 
 
