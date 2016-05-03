@@ -10,7 +10,7 @@ tui.Grid.applyTheme('default');
 
 If you run the code above or don't apply any preset, the **default** preset will be applied. It looks like below.
 
-![screen shot 2016-05-03 at 12 44 18 pm](https://cloud.githubusercontent.com/assets/12269489/14974221/0f47d544-112d-11e6-9281-182d58624c43.png)
+![screen shot 2016-05-03 at 5 17 22 pm](https://cloud.githubusercontent.com/assets/12269489/14979546/0a71f726-115e-11e6-8c27-36b0e4d3a706.png)
 
 Using the **striped** preset adds zebra-striping to the table. 
 ```javascript
@@ -18,7 +18,7 @@ tui.Grid.applyTheme('striped');
 ```
 The result will looks like below. 
 
-![screen shot 2016-05-03 at 12 44 44 pm](https://cloud.githubusercontent.com/assets/12269489/14974230/23ff3982-112d-11e6-9114-be78ea64faba.png)
+![screen shot 2016-05-03 at 5 18 03 pm](https://cloud.githubusercontent.com/assets/12269489/14979547/0bb33ea6-115e-11e6-9107-148826fc6291.png)
 
 If you want more clean and basic style, use the **clean** preset. 
 ```javascript
@@ -26,8 +26,7 @@ tui.Grid.applyTheme('clean');
 ```
 It has a very simple design like below.
 
-![screen shot 2016-05-03 at 12 45 28 pm](https://cloud.githubusercontent.com/assets/12269489/14974232/2a32fc3a-112d-11e6-9cc7-91adc192243c.png)
-
+![screen shot 2016-05-03 at 5 18 52 pm](https://cloud.githubusercontent.com/assets/12269489/14979553/118cdcc4-115e-11e6-89ec-01111587a8d5.png)
 
 
 
