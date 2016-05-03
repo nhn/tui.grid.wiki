@@ -16,7 +16,7 @@ Using the **striped** preset adds zebra-striping to the table.
 ```javascript
 tui.Grid.applyTheme('striped');
 ```
-The result will looks like below. 
+The result will looks like this: 
 
 ![screen shot 2016-05-03 at 5 18 03 pm](https://cloud.githubusercontent.com/assets/12269489/14979547/0bb33ea6-115e-11e6-9107-148826fc6291.png)
 
@@ -28,23 +28,25 @@ It has a very simple design like below.
 
 ![screen shot 2016-05-03 at 5 18 52 pm](https://cloud.githubusercontent.com/assets/12269489/14979553/118cdcc4-115e-11e6-89ec-01111587a8d5.png)
 
-
-
-
-
-
-
 ### Customizing themes
 
-If you want to apply your own styles to the grid, you can extend the preset theme with your own options. The `applyTheme()` method has a second parameter, which extends the existing theme options. For example, if you want to use **clean** preset with only changing the text color to `#000`, you can write code like below.
+If you want to apply your own styles to the grid, you can extend the preset theme with your own options. The `applyTheme()` method has a second parameter, which extends the existing theme options. For example, if you want to use **striped** preset with changing the background colors of head-cells and cells in even rows, you can use the code below.
 
 ```javascript
-tui.Grid.applyTheme('clean', {
-	grid: {
-		text: '#000'
-	}
+tui.Grid.applyTheme('striped', {
+    cell: {
+        head: {
+            background: '#eef'
+        },
+        evenRow: {
+            background: '#fee'
+        }
+    }
 });
 ```
+The result will looks like this:
+
+![screen shot 2016-05-03 at 6 13 19 pm](https://cloud.githubusercontent.com/assets/12269489/14979733/29b829a6-115f-11e6-820d-aa973be07577.png)
 
 The following example extends the **default** preset with the custom options. The options are the same with the **clean** preset. You can see the result by comparing the **default** and the **clean** preset in the screenshots above.
 
