@@ -2,7 +2,7 @@ Toast-UI Grid provides you an easy way to customize the style of the grid. With 
 
 ### Using Built-in Presets
 
-There are three built-in presets in the Toast-UI Grid - **default**, **striped**, **clean**. To apply one of these presets, you only have to add one line of code to your source code:
+There are three built-in presets in the Toast-UI Grid - **default**, **striped** and **clean**. To apply one of these presets, you only have to add one line of code to your source code:
 
 ```javascript
 tui.Grid.applyTheme('striped');
