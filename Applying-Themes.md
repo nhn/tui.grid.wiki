@@ -5,21 +5,37 @@ Toast-UI Grid provides you an easy way to customize the style of the grid. With 
 There are three built-in presets in the Toast-UI Grid - **default**, **striped** and **clean**. To apply one of these presets, you only have to add one line of code to your source code:
 
 ```javascript
-tui.Grid.applyTheme('striped');
+tui.Grid.applyTheme('default');
 ```
 
-Using the **striped** preset adds zebra-striping to the table. The result will looks like below. 
-
-
-
-
-If you want more clean and basic style, use the **clean** preset. It has a very simple design like below.
+If you run the code above or don't apply any preset, the **default** preset will be applied. It looks like below.
 
 
 
 
 
-If you don't apply any preset, the **default** preset will be applied. 
+
+
+Using the **striped** preset adds zebra-striping to the table. 
+```javascript
+tui.Grid.applyTheme('striped');
+```
+The result will looks like below. 
+
+
+
+
+If you want more clean and basic style, use the **clean** preset. 
+```javascript
+tui.Grid.applyTheme('clean');
+```
+It has a very simple design like below.
+
+
+
+
+
+
 
 
 
@@ -140,5 +156,4 @@ The object in the following example has all available options to customize theme
     }
 }
 ```
-
 
