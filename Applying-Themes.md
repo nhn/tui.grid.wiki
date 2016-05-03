@@ -75,79 +75,9 @@ tui.Grid.applyTheme('default',
 });
 ```
 
+You can see all available options at the `tui.Grid.applyTheme()` section of the [API page](http://nhnent.github.io/tui.grid/api).
 
-### Available custom options
 
-The object in the following example has all available options to customize theme.
+### Sample page
 
-```javascript
-{
-    grid: {
-        background: '#fff',
-        border: '#ccc',
-        text: '#444'
-    },
-    selection: {
-        background: '#4daaf9',
-        border: '#004082'
-    },
-    toolbar: {
-        border: '#ccc',
-        background: 'transparent'
-    },
-    scrollbar: {
-        background: '#f5f5f5',
-        thumb: '#d9d9d9',
-        active: '#c1c1c1'
-    },
-    cell: {
-        normal: {
-            background: '#fbfbfb',
-            border: '#e0e0e0',
-            text: '#333'
-            showVerticalBorder: true,
-            showHorizontalBorder: true
-        },
-        head: {
-            background: '#eee',
-            border: '#ccc',
-            text: '#333',
-            showVerticalBorder: true,
-            showHorizontalBorder: true
-        },
-        selectedHead: {
-            background: '#d8d8d8',
-            text: '#333'
-        },
-        focused: {
-            background: '#d8d8d8',
-            border: '#418ed4'
-    	},
-    	required: {
-            background: '#fffdeb',
-            text: '#333'
-    	},
-    	editable: {
-            background: '#fff',
-            text: '#333'
-    	},
-    	disabled: {
-            background: '#fff',
-            text: '#b0b0b0'
-    	},
-    	invalid: {
-            background: '#ff8080',
-            text: '#b0b0b0'
-    	},
-    	dummy: {
-            background: '#fff'
-    	},
-        evenRow: {
-            background: '#fff'
-        },
-        currentRow: {
-            background: '#fff'
-        }
-    }
-}
-```
+You can apply preset themes and customize them with a sample grid [here](http://nhnent.github.io/tui.grid/api/tutorial-sample4.html).
