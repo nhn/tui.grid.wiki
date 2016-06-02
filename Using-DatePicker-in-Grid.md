@@ -4,7 +4,7 @@ The [Toast-UI Date-Picker](https://github.com/nhnent/tui.component.date-picker) 
 
 ## Including Component Files
 
-Before using a Date-Picker, you need to include JS files into your page. As the Date-Picker component uses the `Calendar` component for its own dependency, you need two files - `date-picker.js` and `calendar.js`. If you downloaded the Grid through [Bower](http://bower.io), those files would be in the `bower_components` directory.
+Before using the Date-Picker, you need to include JS files into your page. As the Date-Picker component uses the Calendar component for its own dependency, you need two files - `date-picker.js` and `calendar.js`. If you downloaded the Grid through [Bower](http://bower.io), those files would be in the `bower_components` directory.
 
 ```html
 <script src="bower_components/tui-component-calendar/calendar.js"></script>
