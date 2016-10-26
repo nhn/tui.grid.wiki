@@ -10,3 +10,4 @@
 - [Binding to remote data](https://github.com/nhnent/tui.grid/wiki/Binding-to-remote-data)
 - [Applying Themes](https://github.com/nhnent/tui.grid/wiki/Applying-Themes)
 - [Using DatePicker in Grid](https://github.com/nhnent/tui.grid/wiki/Using-DatePicker-in-Grid)
+- [Using Footer and Summary](https://github.com/nhnent/tui.grid/wiki/Using-Footer-and-Summary)
