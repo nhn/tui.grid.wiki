@@ -95,3 +95,7 @@ grid.setFooterColumnContent('col1', 'footer content');
 ```
 
 This method is useful when you don't want to use the auto-summary and want to set your own value to the column footer dynamically. In this case, you'd better to set `useAutoSummary:false' to prevent a Grid from changing the footer content automatically.
+
+## Example
+
+You can see a Grid using a footer with the auto-summary at the [example page](http://nhnent.github.io/tui.grid/api/tutorial-sample6.html).
