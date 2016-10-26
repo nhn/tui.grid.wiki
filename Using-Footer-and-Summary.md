@@ -1,5 +1,3 @@
-# Using Footer and Summary
-
 The Toast-UI Grid provides the **footer** which is always shown at the bottom of a table regardless of its scroll position. As the footer is usually used to represent the summaries of each column, the Toast-UI Grid also provides useful options for that purpose. 
 
 ## Footer options
