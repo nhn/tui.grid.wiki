@@ -16,14 +16,34 @@ grid.on('click', function(ev) {
 });
 ```
 
-As the `on()` method returns its instance, you can call it with method chaning. 
+As the `on()` method returns its instance, you can call it with method chaining. 
 
-To dettach a handler from a specific event, you can use the public method `off()`. Like the `on()` method, the first argument is a name of target event. The second argument is handler attached, but it is optional. If you don't use the second argument, all handlers attached to the event is detached.
+To detach a handler from a specific event, you can use the public method `off()`. Like the `on()` method, the first argument is a name of target event. The second argument is handler attached, but it is optional. If you don't use the second argument, all handlers attached to the event is detached.
 
 ```javascript
 grid.off('click');
 // or
 grid.off('click', onClickHandler);
+```
+
+When an event occurs, an instance of the `GridEvent` class is passed to the handler attached to the event. It has useful information which can be used by event handler. For example, if the `clickCell` event occurs, `rowKey` and `columnName` value is set to the `GridEvent` object so that user can figure out the address of the target cell.
+
+```javascript
+grid.on('clickCell', function(ev) {
+  if (ev.rowKey === 3 && ev.columnName === 'col1') {
+    // do something
+  }
+});
+```
+
+The `GridEvent` class also has the `stop()` method which can be used to prevent default action of the event. For example, if you want to prevent for a specific row not to be selected, you can attach a handler to the `selectRow` event and call the `ev.stop()`.
+
+```javascript
+grid.on('selectRow', function(ev) {
+  if (ev.rowKey === 3) {
+    ev.stop();  
+  }
+});
 ```
 
 ## Available events
