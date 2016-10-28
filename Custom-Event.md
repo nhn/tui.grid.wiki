@@ -9,9 +9,9 @@ var grid = new tui.Grid({
 // options…
 });
 
-grid.on('click', function(ev) {
+grid.on('click', function() {
   console.log('clicked!!');
-}).on('dblclick', function(ev) {
+}).on('dblclick', function() {
   console.log('double clicked!!');
 });
 ```
