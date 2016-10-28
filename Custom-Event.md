@@ -26,6 +26,7 @@ grid.off('click');
 grid.off('click', onClickHandler);
 ```
 
+## GridEvent
 When an event occurs, an instance of the `GridEvent` class is passed to the handler attached to the event. It has useful information which can be used by event handler. For example, if the `clickCell` event occurs, `rowKey` and `columnName` value is set to the `GridEvent` object so that user can figure out the address of the target cell.
 
 ```javascript
