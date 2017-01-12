@@ -44,6 +44,6 @@ The result of the sample code looks like this:
 
 ![The result of the sample code](https://cloud.githubusercontent.com/assets/12269489/13692635/bcebcdd4-e786-11e5-8b18-437185c52745.png)
 
-## Sample Page
+## Example Page
 
-You can see the sample that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
+You can see the example that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
