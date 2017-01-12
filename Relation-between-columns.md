@@ -85,6 +85,6 @@ grid.setColumnModelList([
 
 In the example above, the value of the 'col1' column determines the option list of the 'col2'. If the value of a cell in the 'col1' is changed to '1', the option list of a cell in 'col2' in the same row will become 'opt1' and 'opt2'. Otherwise, it will become 'opt3' and 'opt4'.
 
-## Sample Page
+## Example Page
 
-You can see the sample Grid, which uses `relationList` [here](https://nhnent.github.io/tui.grid/api/tutorial-sample3.html).
+You can see the sample Grid, which uses `relationList` [here](https://nhnent.github.io/tui.grid/api/tutorial-example3.html).
