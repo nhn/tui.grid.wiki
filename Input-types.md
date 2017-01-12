@@ -66,6 +66,6 @@ The `editOption.list` is an array, in which each element has the `text` and the 
 Unlike other types, the `checkbox` type uses multiple values. When you check multiple checkboxes, the value of the cell will be the concatenated string of all checked values separated with comma. For example, if the model of the 'browser' column is like the sample above and the boxes of 'IE 9', 'Firefox' and 'Chrome' are checked, the value of the cell should be `'1,4,5'`.
 
 
-## Sample Page
+## Example Page
 
-You can see the sample which uses various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-sample1.html).
+You can see the example which uses various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
