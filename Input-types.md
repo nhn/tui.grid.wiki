@@ -47,7 +47,7 @@ columnModelList: [
             type: 'checkbox',
             list: [
                 {text: 'IE 9', value: 1},
-                {text: 'IE 10 `', value: 2},
+                {text: 'IE 10', value: 2},
                 {text: 'IE 11', value: 3},
                 {text: 'Firefox', value: 4}
                 {text: 'Chrome', value: 5}
