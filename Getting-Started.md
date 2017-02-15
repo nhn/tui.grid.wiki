@@ -23,7 +23,6 @@ Now you can include the script files to your html page. If you download files th
 
 ```html
 <script src="bower_components/jquery/jquery.js"></script>
-<script src="bower_components/jquery-json/dist/jquery.json.min.js"></script>
 <script src="bower_components/underscore/underscore.js"></script>
 <script src="bower_components/backbone/backbone.js"></script>
 <script src="bower_components/tui-code-snippet/code-snippet.js"></script>
