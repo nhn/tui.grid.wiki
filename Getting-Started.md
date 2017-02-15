@@ -11,7 +11,6 @@ This downloads all necessary files for the **Toast-UI Grid**, including all depe
 You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But you have to download all dependencies below manually as well.
 
 - jquery ~1.8.3
-- jquery-json ~2.5.1
 - underscore >= 1.5.0
 - backbone ~1.1.2
 - tui-code-snippet ~1.0.2
