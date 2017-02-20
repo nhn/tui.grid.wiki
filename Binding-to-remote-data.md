@@ -60,7 +60,7 @@ The response data should be a JSON string. If the request is processed successfu
     - **contents** `{array}` : An array of row data. Same value with the parameter of `grid.setRowList()` method.
     - **pagination**
         - **page** `{number}` : Current page number
-        - **totalCount** `{number} : Count of all rows
+        - **totalCount** `{number}` : Count of all rows
 
 If an error occurred when processing the request, `result` should be `false` and the `message` should be added.
 
