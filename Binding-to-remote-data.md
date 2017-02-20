@@ -15,7 +15,7 @@ The `use` method receives an option object as a parameter, which has properties 
 
 - **perPage** `{number}` : Number of rows displayed in a page
 - **api**
-    - **readData** '{string}` : URL to which the request for fetching data is sent
+    - **readData** `{string}` : URL to which the request for fetching data is sent
 
 There are also another properties available in this option, which you can find at the `module:addon/net` section of [the API page](http://nhnent.github.io/tui.grid/api/).
 
