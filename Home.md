@@ -5,7 +5,7 @@
 ## Features
 
 - [Input types](https://github.com/nhnent/tui.grid/wiki/Input-types)
-- [Multi column header](https://github.com/nhnent/tui.grid/wiki/Multi-column-header)
+- [Complex columns](https://github.com/nhnent/tui.grid/wiki/Complex-columns)
 - [Relation between columns](https://github.com/nhnent/tui.grid/wiki/Relation-between-columns)
 - [Binding to remote data](https://github.com/nhnent/tui.grid/wiki/Binding-to-remote-data)
 - [Applying Themes](https://github.com/nhnent/tui.grid/wiki/Applying-Themes)
