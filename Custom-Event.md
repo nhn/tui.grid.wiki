@@ -10,9 +10,9 @@ var grid = new tui.Grid({
 });
 
 grid.on('click', function() {
-  console.log('clicked!!');
+    console.log('clicked!!');
 }).on('dblclick', function() {
-  console.log('double clicked!!');
+    console.log('double clicked!!');
 });
 ```
 
@@ -27,13 +27,13 @@ grid.off('click', onClickHandler);
 ```
 
 ## GridEvent
-When an event occurs, an instance of the `GridEvent` class is passed to the handler attached to the event. It has useful information which can be used by event handler. For example, if the `clickCell` event occurs, `rowKey` and `columnName` value is set to the `GridEvent` object so that user can figure out the address of the target cell.
+When an event occurs, an instance of the `GridEvent` class is passed to the handler attached to the event. It has useful information which can be used by event handler. For example, if the `click` event occurs, `rowKey` and `name` value is set to the `GridEvent` object so that user can figure out the address of the target cell.
 
 ```javascript
-grid.on('clickCell', function(ev) {
-  if (ev.rowKey === 3 && ev.columnName === 'col1') {
-    // do something
-  }
+grid.on('click', function(ev) {
+    if (ev.rowKey === 3 && ev.name === 'col1') {
+      // do something
+    }
 });
 ```
 
@@ -41,22 +41,28 @@ The `GridEvent` class also has the `stop()` method which can be used to prevent 
 
 ```javascript
 grid.on('selectRow', function(ev) {
-  if (ev.rowKey === 3) {
-    ev.stop();  
-  }
+    if (ev.rowKey === 3) {
+      ev.stop();  
+    }
+});
+```
+
+The `GridEvent` class can have a `nativeEvent` property, this is the browser's native events like `click`, `mousedown` and so on.
+
+```javascript
+grid.on('mousedown', function(ev) {
+    console.log(ev.nativeEvent);
 });
 ```
 
 ## Available events
 
-- `click` : When a mouse button is clicked on the Grid
-- `dblclick` : When a mouse button is double clicked on the Grid
-- `mousedown` :  When a mouse button is pressed on the Grid
-- `clickCell` : When a mouse button is clicked on a table cell 
-- `dblclickCell` : When a mouse button is double clicked on a table cell
-- `mouseoverCell` : When a mouse pointer is moved onto a table cell
-- `mouseoutCell` : When a mouse pointer is moved off fomr a table cell
-- `selectRow` : When a table row is selected
+- `click` : When a mouse button is clicked on a table cell
+- `dblclick` : When a mouse button is double clicked on a table cell
+- `mousedown` :  When a mouse button is pressed on a table cell
+- `mouseover` : When a mouse pointer is moved onto a table cell
+- `mouseout` : When a mouse pointer is moved off a table cell
+- `focusChanged` : When a table cell is selected
 
 There are other events which is used only when the `Net` addon is enabled.
 
