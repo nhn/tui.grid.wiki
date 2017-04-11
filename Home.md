@@ -11,7 +11,7 @@
 - [Applying Themes](https://github.com/nhnent/tui.grid/wiki/Applying-Themes)
 - [Using DatePicker component](https://github.com/nhnent/tui.grid/wiki/Using-DatePicker-component)
 - [Footer and Summary](https://github.com/nhnent/tui.grid/wiki/Footer-and-Summary)
-- [Custom Event](https://github.com/nhnent/tui.grid/wiki/Custom-Event)
+- [CustomEvent](https://github.com/nhnent/tui.grid/wiki/CustomEvent)
 
 ## Etc.
 
