@@ -6,23 +6,23 @@ To enable the footer, you should add `footer` property to the option object whic
 
 ```javascript
 var grid = new tui.Grid({
-  el: $('#grid'),
-  columnModelList: [/* … */],
-  footer: {
-    height: 100,  // by pixel
-    columnContent: {
-      col1: {
-        template: function() {
-          return 'col1 footer';
+    el: $('#grid'),
+    columns: [/* … */],
+    footer: {
+        height: 100,  // by pixel
+        columnContent: {
+            col1: {
+                template: function() {
+                    return 'col1 footer';
+                }
+            },
+            col2: {
+                template: function() {
+                    return 'col2 footer';
+                }
+            }
         }
-      },
-      col2: {
-        template: function() {
-          return 'col2 footer';
-        }
-      }
     }
-  }
 });
 ```
 
@@ -37,16 +37,16 @@ If you set an object for a specific column to the `columnContent` property, the 
 ```javascript
 // …
 columnContent: {
-  col1: {
-    template: function(summary) {
-      return 'sum: ' + summary.sum + '<br>avg: ' + summary.avg;
+    col1: {
+        template: function(summary) {
+            return 'sum: ' + summary.sum + '<br>avg: ' + summary.avg;
+        }
+    },
+    col2: {
+        template: function(summary) {
+            return 'max: ' + summary.max + '<br>min: ' + summary.min;
+        }
     }
-  },
-  col2: {
-    template: function(summary) {
-      return 'max: ' + summary.max + '<br>min: ' + summary.min;
-    }
-  }
 }
 // …
 ```
@@ -71,13 +71,13 @@ There is another property available for a value object of the `columnContent`. T
 ```javascript
 // …
 columnContent: {
-  col1: {
-    useAutoSummary: false,
-    template: function() {
-      return 'static content';
-    }
-  },
-  // …
+    col1: {
+        useAutoSummary: false,
+        template: function() {
+            return 'static content';
+        }
+    },
+    // …
 }
 // …
 ```
@@ -92,8 +92,8 @@ A Grid instance also has a public API to change a content of a column footer. `s
 grid.setFooterColumnContent('col1', 'footer content');
 ```
 
-This method is useful when you don't want to use the auto-summary and want to set your own value to the column footer dynamically. In this case, you'd better to set `useAutoSummary:false' to prevent a Grid from changing the footer content automatically.
+This method is useful when you don't want to use the auto-summary and want to set your own value to the column footer dynamically. In this case, you'd better to set `useAutoSummary: false' to prevent a Grid from changing the footer content automatically.
 
 ## Example
 
-You can see a Grid using a footer with the auto-summary at the [example page](http://nhnent.github.io/tui.grid/api/tutorial-example6.html).
+You can see a Grid using a footer with the auto-summary at the [example page](http://nhnent.github.io/tui.grid/api/tutorial-example9.html).
