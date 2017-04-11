@@ -1,40 +1,42 @@
-## Using the `columnMerge`
+## Using the `header.complexColumns`
 
-The Toast-UI Grid allows you to group columns under a parent column header. Using the `columnMerge` option, you can build a tree-like structure, where one or more columns can be grouped together by a parent header. The parent header can also be a child of another parent header.
+The Toast-UI Grid allows you to group columns under a parent column header. Using the `header.complexColumns` option, you can build a tree-like structure, where one or more columns can be grouped together by a parent header. The parent header can also be a child of another parent header.
 
-The `columnMerge` option is an array, in which each element specifies a parent column. Similar to normal columns, the parent column has the `columnName` and the `title` properties. But you can specify child columns with the `columnNameList` property.
+The `header.complexColumns` option is an array, in which each element specifies a parent column. Similar to normal columns, the parent column has the `name` and the `title` properties. But you can specify child columns with the `childNames` property.
 
 Let's see the example below.
 
 ```javascript
 var grid = new tui.Grid({
     el: $('#wrapper'),
-    columnModelList: [
+    columns: [
         {
             title: 'col1',
-            columnName: 'col1',
+            name: 'col1',
         },
         {
             title: 'col2',
-            columnName: 'col2',  
+            name: 'col2',  
         },
         {
             title: 'col3',
-            columnName: 'col3'    
+            name: 'col3'    
         }
     ],
-    columnMerge: [
-        {
-            title: 'col1 + col2',
-            columnName: 'parent1',
-            columnNameList: ['col1', 'col2']            
-        },
-        {
-            title: 'col1 + col2 + col3',
-            columnName: 'parent2',
-            columnNameList: ['parent1', 'col3']
-        }
-    ]
+    header: {
+        complexColumns: [
+            {
+                title: 'col1 + col2',
+                name: 'parent1',
+                childNames: ['col1', 'col2']            
+            },
+            {
+                title: 'col1 + col2 + col3',
+                name: 'parent2',
+                childNames: ['parent1', 'col3']
+            }
+        ]
+    }
 });
 ```
 
@@ -46,4 +48,4 @@ The result of the sample code looks like this:
 
 ## Example Page
 
-You can see the example that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
+You can see the example that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-example3.html).
