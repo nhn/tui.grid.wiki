@@ -57,7 +57,7 @@ The response data should be a JSON string. If the request is processed successfu
 
 - **result** `{boolean}` : `true` if the request is processed successfully, `false` if not
 - **data**
-    - **contents** `{array}` : An array of row data. Same value with the parameter of `grid.setRowList()` method.
+    - **contents** `{array}` : An array of row data. Same value with the parameter of `grid.setData()` method.
     - **pagination**
         - **page** `{number}` : Current page number
         - **totalCount** `{number}` : Count of all rows
@@ -107,11 +107,11 @@ net.request('updateData'); // Send a request to '/api/updateData'
 
 If you call the `request()` method, the Net sends the request with a changed data. The data is a JSON string of an array which contains all data of changed rows. For example, if you change two rows in the data and then call `request('updateData')`, data string being sent will be like this:
 ```
-updateList=[{"c1":"data1-1","c2":"data1-2,"rowKey":1},{"c1":"data2-1","c2":data2-2,"rowKey":2}]
+updatedRows=[{"c1":"data1-1","c2":"data1-2,"rowKey":1},{"c1":"data2-1","c2":data2-2,"rowKey":2}]
 ```
 (In the real case, the data will be URL-Encoded)
 
-Another APIs use the same type of the data with a different parameter name. The `craeteDate` uses **createList**, and the `deleteData` uses **deleteList** as a name of parameter. In the case of `modifyData`, names of the parameter includes **createList**, **updateList**, and **deleteList**.
+Another APIs use the same type of the data with a different parameter name. The `craeteDate` uses **createdRows**, and the `deleteData` uses **deletedRows** as a name of parameter. In the case of `modifyData`, names of the parameter includes **createdRows**, **updatedRows**, and **deletedRows**.
 
 The response data from the remote server, which is also a JSON string, should be like this.
 
@@ -165,3 +165,7 @@ grid.use('Net', {
 ```
 
 If you click a button, and if the server already implemented the feature, then the browser will start to download the data as an excel file. The request protocol is the same with the protocol of `readData`. However, in the case of `downloadExcelAll` API, the `page` and the `perPage` parameter will be excluded.
+
+## Example Page
+
+You can see the example that binding to remote data [here](https://nhnent.github.io/tui.grid/api/tutorial-example10.html).
