@@ -12,3 +12,7 @@
 - [Using DatePicker component](https://github.com/nhnent/tui.grid/wiki/Using-DatePicker-component)
 - [Footer and Summary](https://github.com/nhnent/tui.grid/wiki/Footer-and-Summary)
 - [Custom Event](https://github.com/nhnent/tui.grid/wiki/Custom-Event)
+
+## Etc.
+
+- [v2.0 Migration Guide](https://github.com/nhnent/tui.grid/wiki/TUI-Grid-2.0-Migration-Guide)
