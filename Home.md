@@ -15,4 +15,4 @@
 
 ## Etc.
 
-- [v2.0 Migration Guide (Korean)](https://github.com/nhnent/tui.grid/wiki/TUI-Grid-2.0-Migration-Guide)
+- [TUI Grid v2.0 Migration Guide (Korean)](https://github.com/nhnent/tui.grid/wiki/TUI-Grid-2.0-Migration-Guide)
