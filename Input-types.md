@@ -1,22 +1,22 @@
-## Using `editOption.type`
+## Using `editOptions.type`
 
-In the Toast-UI Grid, various input types can be used to present cell data. You can specify it with the `editOption.type` option of `columnModelList`.
+In the Toast-UI Grid, various input types can be used to present cell data. You can specify it with the `editOptions.type` option of `columns`.
 
 ```javascript
 var grid = new tui.Grid({
     // ... another options
-    columnModelList: [
+    columns: [
         {
             title: 'ID',
-            columnName: 'id',
-            editOption: {
+            name: 'id',
+            editOptions: {
                 type: 'text'    
             }  
         },
         {
             title: 'PASSWORD',
-            columnName: 'password',
-            editOption: {
+            name: 'password',
+            editOptions: {
                 type: 'text-password'
             }    
         }
@@ -28,24 +28,24 @@ Available types are in the following list:
 
 - **normal** : Plain text (not editable)
 - **text** : Text input (`input[type=text]`)
-- **text-password** : Password input (`input[type=password]`)
+- **password** : Password input (`input[type=password]`)
 - **checkbox** : Check box (`input[type=checkbox]`)
 - **radio** : Radio button (`input[type=radio]`)
 - **select** : Select box (`select`)
 
 
-## Using `editOption.list`
+## Using `editOptions.listItems`
 
-To use the `checkbox`, `radio`, and `select` types, you need to set list options using the `editOption.list` option.
+To use the `checkbox`, `radio`, and `select` types, you need to set list options using the `editOptions.listItems` option.
 
 ```javascript
-columnModelList: [
+columns: [
     {
         title: 'BROWSER',
-        columnName: 'browser',
-        editOption: {
+        name: 'browser',
+        editOptions: {
             type: 'checkbox',
-            list: [
+            listItems: [
                 {text: 'IE 9', value: 1},
                 {text: 'IE 10', value: 2},
                 {text: 'IE 11', value: 3},
@@ -58,7 +58,7 @@ columnModelList: [
 ]
 ```
 
-The `editOption.list` is an array, in which each element has the `text` and the `value` property. The `text` property will be shown as a label of the item, and the `value` property will be used as a value of the cell.
+The `editOptions.listItems` is an array, in which each element has the `text` and the `value` property. The `text` property will be shown as a label of the item, and the `value` property will be used as a value of the cell.
 
 
 ## Value of `checkbox` Type
@@ -68,4 +68,4 @@ Unlike other types, the `checkbox` type uses multiple values. When you check mul
 
 ## Example Page
 
-You can see the example which uses various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
+You can see the example which uses various input types [here](https://nhnent.github.io/tui.grid/api/tutorial-example4.html).
