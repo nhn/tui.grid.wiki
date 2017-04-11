@@ -12,7 +12,7 @@ You can also download these files manually at the [dist directory](https://githu
 
 - jquery ~1.8.3
 - underscore >= 1.5.0
-- backbone ~1.1.2
+- backbone ~1.3.3
 - tui-code-snippet ~1.0.2
 - tui-component-pagination ~2.1.0 *(Optional. Required if you use pagination)*
 - tui-component-date-picker ~2.1.0 *(Optional. Required if you use date-picker)*
