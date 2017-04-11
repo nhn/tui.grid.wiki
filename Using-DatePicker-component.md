@@ -1,22 +1,21 @@
-The [Toast-UI Date-Picker](https://github.com/nhnent/tui.component.date-picker) component can be easily integrated into the Toast-UI Grid. Just by adding some options to the `columnModelList`, you can use a Date-Picker in the Grid without extra coding.
+The [Toast-UI Date-Picker](https://github.com/nhnent/tui.component.date-picker) component can be easily integrated into the Toast-UI Grid. Just by adding some options to the `columns`, you can use a Date-Picker in the Grid without extra coding.
 
-*(This feature has been added from version 1.3.0.)*
+*(This feature has been added from version 2.1.0)*
 
 ## Including Component Files
 
-Before using the Date-Picker, you need to include JS files into your page. As the Date-Picker component uses the Calendar component for its own dependency, you need two files - `date-picker.js` and `calendar.js`. If you downloaded the Grid through [Bower](http://bower.io), those files would be in the `bower_components` directory.
+Before using the Date-Picker, you need to include JS file into your page. If you downloaded the Grid through [Bower](http://bower.io), this file would be in the `bower_components` directory.
 
 ```html
-<script src="bower_components/tui-component-calendar/calendar.js"></script>
-<script src="bower_components/tui-component-date-picker/date-picker.js"></script>
+<script src="bower_components/tui-component-date-picker/dist/tui-component-datepicker.js"></script>
 ```
 
-You can also download those files manually. For more information, see 
-Github repository of the [Calendar](https://github.com/nhnent/tui.component.calendar) and [Date-picker](https://github.com/nhnent/tui.component.date-picker).
+You can also download this file manually. For more information, see 
+Github repository of the [Date-Picker](https://github.com/nhnent/tui.component.date-picker).
 
-## Adding options to the `columnModelList`
+## Adding options to the `columns `
 
-To use a Date-Picker, you need to add the `component` option to the `columnModelList`. This is all you need to do, since the Grid internally creates instances of `tui-component-calendar` and `tui-component-date-picker`, and controls them in response to user control. The option looks like below.
+To use a Date-Picker, you need to add the `component` option to the `columns`. This is all you need to do, since the Grid internally creates a instance of `tui-component-date-picker`, and controls it in response to user control. The option looks like below.
 
 ```javascript
 [
@@ -27,7 +26,11 @@ To use a Date-Picker, you need to add the `component` option to the `columnModel
             type: 'text',
         },
         component: {
-            name: 'datePicker'
+            name: 'datePicker',
+            options: {
+                format: 'yy/MM/dd',
+                date: new Date(2017, 0, 1)
+            }
         }
     },
     {
@@ -38,10 +41,10 @@ To use a Date-Picker, you need to add the `component` option to the `columnModel
         },
         component: {
             name: 'datePicker',
-            option: {
-                dateForm: 'yyyy-mm-dd',
+            options: {
+                date: new Date(2014, 3, 10),
                 selectableRanges: [
-                    [{year: 2015, month: 5, date: 10}, {year: 2016, month: 7, date: 20}]
+                    [new Date(2014, 3, 10), new Date(2014, 5, 20)]
                 ]
             }
         }
@@ -49,7 +52,7 @@ To use a Date-Picker, you need to add the `component` option to the `columnModel
 ]
 ```
 
-Notice that the value of the `editOption.type` is `text`. The Date-Picker component will be activated only for the `text` type column. 
+Notice that the value of the `editOptions.type` is `text`. The Date-Picker component will be activated only for the `text` type column. 
 
 Let's see the each property of the `component` object.
 
@@ -57,12 +60,12 @@ Let's see the each property of the `component` object.
 
 The `name` property indicates a name of the target component. You should set this value to `datePicker` for using a Date-Picker component.
 
-### `component.option`
+### `component.options`
 
-Using the `option` property, you can set up options to be used to create a Date-Picker instance. The available options are `date`, `dateForm` and `selectableRanges`. For more information, see the [Date-Picker API page](http://nhnent.github.io/tui.component.date-picker/latest). 
+Using the `options` property, you can set up options to be used to create a Date-Picker instance. The available options are `date`, `format` and `selectableRanges`. For more information, see the [Date-Picker API page](http://nhnent.github.io/tui.component.date-picker/latest). 
 
 *(Although there are much more options available for the Date-Picker component, other options are restricted as they might cause some integration issues.)*
 
 ## Example Page
 
-You can see the sample Grid using Date-Picker component [here](https://nhnent.github.io/tui.grid/api/tutorial-example5.html).
+You can see the sample Grid using Date-Picker component [here](https://nhnent.github.io/tui.grid/api/tutorial-example8.html).
