@@ -265,9 +265,9 @@
 
 ### isModifed
 
-| 변경 전 | 변경 후 |
-| ---- | ---- |
-| isChanged | isModified |
+| 변경 전 | 변경 후 | 비고 |
+| ---- | ---- | ---- |
+| isChanged | isModified | `getModifiedRows` 변경에 따른 API명 변경 |
 
 ### getModifiedRows 옵션 변경
 
