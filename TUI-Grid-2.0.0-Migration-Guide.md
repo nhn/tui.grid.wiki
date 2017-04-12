@@ -263,6 +263,12 @@
 | setColumnModelList | setColumns |
 | getColumnModelList | getColumns |
 
+### isModifed
+
+| 변경 전 | 변경 후 |
+| ---- | ---- |
+| isChanged | isModified |
+
 ### getModifiedRows 옵션 변경
 
 | 변경 전 | 변경 후 |
