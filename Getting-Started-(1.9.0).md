@@ -12,10 +12,10 @@ You can also download these files manually at the [dist directory](https://githu
 
 - jquery ~1.8.3
 - underscore >= 1.5.0
-- backbone ~1.3.3
+- backbone ~1.1.2
 - tui-code-snippet ~1.0.2
-- tui-component-pagination ~2.1.0 *(Optional. Required if you use pagination)*
-- tui-component-date-picker ~2.1.0 *(Optional. Required if you use date-picker)*
+- tui-component-pagination ~1.0.0 *(Optional. Required if you use pagination)*
+
 
 ## Including Files
 
@@ -26,8 +26,7 @@ Now you can include the script files to your html page. If you download files th
 <script src="bower_components/underscore/underscore.js"></script>
 <script src="bower_components/backbone/backbone.js"></script>
 <script src="bower_components/tui-code-snippet/code-snippet.js"></script>
-<script src="bower_components/tui-component-pagination/dist/tui-pagination.js"></script>
-<script src="bower_components/tui-component-date-picker/dist/tui-datepicker.js"></script>
+<script src="bower_components/tui-component-pagination/pagination.js"></script>
 <script src="bower_components/tui-grid/dist/grid.js"></script>
 ```
 
@@ -46,55 +45,56 @@ To use the **Toast-UI Grid** in your page, you should create an instance of `tui
 ```javascript
 var grid = new tui.Grid({
     el: $('#wrapper'), // only required. other options are optional
-    data: [ ... ],
-    virtualScrolling: true,
-    editingEvent: 'click',
-    ...
+    selectType: 'checkbox',
+    displayRowCount: 5,
+    headerHeight: 50,
+    rowHeight: 35,
+    toolbar: null
 });
 ```
 
 The `tui.Grid` class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must exist in advance when creating the instance.
 
-Another options like `data`, `virtualScrolling`, `editingEvent` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/api).
+Another options like `selectType`, `displayRowCount` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/api).
 
 ## Defining Column Models
 
-Before you add data to the Grid, you need to define column models which specify the schema of data. You can use `setColumns()` method to define them, like an example below.
+Before you add data to the Grid, you need to define column models which specify the schema of data. You can use `setColumnModelList()` method to define them, like an example below.
 
 ```javascript
-grid.setColumns([
+grid.setColumnModelList([
     {
         title: 'ID',
-        name: 'id'
+        columnName: 'id'
     },
     {
         title: 'CITY',
-        name: 'city',
-        editOptions: {
+        columnName: 'city',
+        editOption: {
             type: 'text'    
         }    
     },
     {
         title: 'COUNTRY',
-        name: 'country',
-        editOptions: {
-            type: 'checkbox'    
+        columnName: 'country',
+        editOption: {
+            type: 'text'    
         }
     }
 ]);
 ```
 
-The `setColumns()` method receives an array as a parameter, in which each element specifies a column definition.
-The `name` property is only required, and it's used as a key of row data. The string value defined as the `title` property is shown in the column header. It's optional, but it would be better to set it because the column header will be empty without this value.
+The `setColumnModelList()` method receives an array as a parameter, in which each element specifies a column definition.
+The `columnName` property is only required, and it's used as a key of row data. The string value defined as the `title` property is shown in the column header. It's optional, but it would be better to set it because the column header will be empty without this value.
 
-You can specify the input type of the column using the `editOptions.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOptions`. You can find the details about the `editOptions` at the [API page](https://nhnent.github.io/tui.grid/api).
+You can specify the input type of the column using the `editOption.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOption`. You can find the details about the `editOption` at the [API page](https://nhnent.github.io/tui.grid/api).
 
-You can also define the column models with a `columns` option when creating a `tui.Grid` instance.
+You can also define the column models with a `columnModelList` option when creating a `tui.Grid` instance.
 
 ```javascript
 var grid = new tui.Grid({
     el: $('#wrapper'),
-    columns: [
+    columnModelList: [
         // ... same array as above example
     ],
     // another options ...
@@ -103,10 +103,10 @@ var grid = new tui.Grid({
 
 ## Setting data
 
-Finally, you can set your data to the Grid using the `data` option or the `setData()` method.
+Finally, you can set your data to the Grid using the `setRowList()` method.
 
 ```javascript
-var gridData = [
+grid.setRowList([
     {
         id: '10012',
         city: 'Seoul',
@@ -132,26 +132,11 @@ var gridData = [
         city: 'Reykjavik',
         country: 'Iceland'
     }
-];
-
-// case 1 : using data option
-var grid = new tui.Grid({
-    el: $('#wrapper'),
-    data: gridData,
-    ...
-});
-
-// case 2 : using setData method
-grid.setRowList(gridData);
+]);
 ```
 
-The `data` option or the `setData()` method receives an array as a parameter, in which each element specifies a row data. The data is just a plain object. You can see that the properties of each row data matches the `name` properties of the column models, that is specified above.
+The `setRowList()` method receives an array as a parameter, in which each element specifies a row data. The data is just a plain object. You can see that the properties of each row data matches the `columnName` properties of the column models, that is specified above.
 
 Then you can see the table of your data on your screen.
 
 ![First grid example](https://cloud.githubusercontent.com/assets/12269489/13629114/2d2469ee-e61a-11e5-9aaa-fdcce5d428c0.png)
-
-
-## Example Page
-
-You can see the basic example [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
