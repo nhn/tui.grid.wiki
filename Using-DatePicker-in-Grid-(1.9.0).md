@@ -1,6 +1,6 @@
 The [Toast-UI Date-Picker](https://github.com/nhnent/tui.component.date-picker) component can be easily integrated into the Toast-UI Grid. Just by adding some options to the `columnModelList`, you can use a Date-Picker in the Grid without extra coding.
 
-*(This feature has been added from version 1.3.0.)*
+*(This feature has been added from version 1.3.0)*
 
 ## Including Component Files
 
