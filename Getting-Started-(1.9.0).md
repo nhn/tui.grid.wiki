@@ -55,7 +55,7 @@ var grid = new tui.Grid({
 
 The `tui.Grid` class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must exist in advance when creating the instance.
 
-Another options like `selectType`, `displayRowCount` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/api).
+Another options like `selectType`, `displayRowCount` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/1.9.0).
 
 ## Defining Column Models
 
@@ -87,7 +87,7 @@ grid.setColumnModelList([
 The `setColumnModelList()` method receives an array as a parameter, in which each element specifies a column definition.
 The `columnName` property is only required, and it's used as a key of row data. The string value defined as the `title` property is shown in the column header. It's optional, but it would be better to set it because the column header will be empty without this value.
 
-You can specify the input type of the column using the `editOption.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOption`. You can find the details about the `editOption` at the [API page](https://nhnent.github.io/tui.grid/api).
+You can specify the input type of the column using the `editOption.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOption`. You can find the details about the `editOption` at the [API page](https://nhnent.github.io/tui.grid/1.9.0).
 
 You can also define the column models with a `columnModelList` option when creating a `tui.Grid` instance.
 
