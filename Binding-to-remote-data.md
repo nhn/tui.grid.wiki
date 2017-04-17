@@ -168,4 +168,4 @@ If you click a button, and if the server already implemented the feature, then t
 
 ## Example Page
 
-You can see the example that binding to remote data [here](https://nhnent.github.io/tui.grid/api/tutorial-example10.html).
+You can see the example that binding to remote data [here](https://nhnent.github.io/tui.grid/1.9.0/tutorial-example10.html).
