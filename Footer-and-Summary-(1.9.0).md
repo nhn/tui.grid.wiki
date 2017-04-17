@@ -96,4 +96,4 @@ This method is useful when you don't want to use the auto-summary and want to se
 
 ## Example
 
-You can see a Grid using a footer with the auto-summary at the [example page](http://nhnent.github.io/tui.grid/api/tutorial-example6.html).
+You can see a Grid using a footer with the auto-summary at the [example page](http://nhnent.github.io/tui.grid/1.9.0/tutorial-example6.html).
