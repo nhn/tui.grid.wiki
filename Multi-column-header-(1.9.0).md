@@ -46,4 +46,4 @@ The result of the sample code looks like this:
 
 ## Example Page
 
-You can see the example that is using more complex column headers [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
+You can see the example that is using more complex column headers [here](https://nhnent.github.io/tui.grid/1.9.0/tutorial-example1.html).
