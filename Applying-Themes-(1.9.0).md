@@ -76,7 +76,7 @@ tui.Grid.applyTheme('default',
 });
 ```
 
-You can see all available options at the `tui.Grid.applyTheme()` section of the [API page](http://nhnent.github.io/tui.grid/api).
+You can see all available options at the `tui.Grid.applyTheme()` section of the [API page](http://nhnent.github.io/tui.grid/1.9.0).
 
 
 ### Example page
