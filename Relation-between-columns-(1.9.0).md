@@ -87,4 +87,4 @@ In the example above, the value of the 'col1' column determines the option list 
 
 ## Example Page
 
-You can see the sample Grid, which uses `relationList` [here](https://nhnent.github.io/tui.grid/api/tutorial-example3.html).
+You can see the sample Grid, which uses `relationList` [here](https://nhnent.github.io/tui.grid/1.9.0/tutorial-example3.html).
