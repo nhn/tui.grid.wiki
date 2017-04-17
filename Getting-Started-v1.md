@@ -1,0 +1,157 @@
+## Downloading Files
+
+The recommended way to download the **Toast-UI Grid** as a package is through the [bower](http://bower.io), which is a package manager for the front-end. If you've installed the *bower*, run this command in the directory of your project.
+
+```
+bower install tui-grid
+```
+
+This downloads all necessary files for the **Toast-UI Grid**, including all dependencies.
+
+You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But you have to download all dependencies below manually as well.
+
+- jquery ~1.8.3
+- underscore >= 1.5.0
+- backbone ~1.3.3
+- tui-code-snippet ~1.0.2
+- tui-component-pagination ~2.1.0 *(Optional. Required if you use pagination)*
+- tui-component-date-picker ~2.1.0 *(Optional. Required if you use date-picker)*
+
+## Including Files
+
+Now you can include the script files to your html page. If you download files through the *bower*, they will be in the `bower_components` directory.
+
+```html
+<script src="bower_components/jquery/jquery.js"></script>
+<script src="bower_components/underscore/underscore.js"></script>
+<script src="bower_components/backbone/backbone.js"></script>
+<script src="bower_components/tui-code-snippet/code-snippet.js"></script>
+<script src="bower_components/tui-component-pagination/dist/tui-pagination.js"></script>
+<script src="bower_components/tui-component-date-picker/dist/tui-datepicker.js"></script>
+<script src="bower_components/tui-grid/dist/grid.js"></script>
+```
+
+You need to include the CSS file as well.
+
+```html
+<link rel="stylesheet" type="text/css" href="bower_components/tui-grid/dist/grid.css" />
+```
+
+There is one more thing to do. The Toast-UI Grid uses two images to display a loading-indicator and icons, `ani_loading.gif` and `icons.gif` respectively. In the CSS file, paths of these images are specified with the relative path `../images/`. If you place the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
+
+## Creating an Instance
+
+To use the **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like example below.
+
+```javascript
+var grid = new tui.Grid({
+    el: $('#wrapper'), // only required. other options are optional
+    data: [ ... ],
+    virtualScrolling: true,
+    editingEvent: 'click',
+    ...
+});
+```
+
+The `tui.Grid` class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must exist in advance when creating the instance.
+
+Another options like `data`, `virtualScrolling`, `editingEvent` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/api).
+
+## Defining Column Models
+
+Before you add data to the Grid, you need to define column models which specify the schema of data. You can use `setColumns()` method to define them, like an example below.
+
+```javascript
+grid.setColumns([
+    {
+        title: 'ID',
+        name: 'id'
+    },
+    {
+        title: 'CITY',
+        name: 'city',
+        editOptions: {
+            type: 'text'    
+        }    
+    },
+    {
+        title: 'COUNTRY',
+        name: 'country',
+        editOptions: {
+            type: 'checkbox'    
+        }
+    }
+]);
+```
+
+The `setColumns()` method receives an array as a parameter, in which each element specifies a column definition.
+The `name` property is only required, and it's used as a key of row data. The string value defined as the `title` property is shown in the column header. It's optional, but it would be better to set it because the column header will be empty without this value.
+
+You can specify the input type of the column using the `editOptions.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOptions`. You can find the details about the `editOptions` at the [API page](https://nhnent.github.io/tui.grid/api).
+
+You can also define the column models with a `columns` option when creating a `tui.Grid` instance.
+
+```javascript
+var grid = new tui.Grid({
+    el: $('#wrapper'),
+    columns: [
+        // ... same array as above example
+    ],
+    // another options ...
+});
+```
+
+## Setting data
+
+Finally, you can set your data to the Grid using the `data` option or the `setData()` method.
+
+```javascript
+var gridData = [
+    {
+        id: '10012',
+        city: 'Seoul',
+        country: 'South Korea'
+    },
+    {
+        id: '10013',
+        city: 'Tokyo',
+        country: 'Japan'    
+    },
+    {
+        id: '10014',
+        city: 'London',
+        country: 'England'
+    },
+    {
+        id: '10015',
+        city: 'Ljubljana',
+        country: 'Slovenia'
+    },
+    {
+        id: '10016',
+        city: 'Reykjavik',
+        country: 'Iceland'
+    }
+];
+
+// case 1 : using data option
+var grid = new tui.Grid({
+    el: $('#wrapper'),
+    data: gridData,
+    ...
+});
+
+// case 2 : using setData method
+grid.setRowList(gridData);
+```
+
+The `data` option or the `setData()` method receives an array as a parameter, in which each element specifies a row data. The data is just a plain object. You can see that the properties of each row data matches the `name` properties of the column models, that is specified above.
+
+Then you can see the table of your data on your screen.
+
+![First grid example](https://cloud.githubusercontent.com/assets/12269489/13629114/2d2469ee-e61a-11e5-9aaa-fdcce5d428c0.png)
+
+
+## Example Page
+
+You can see the basic example [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
