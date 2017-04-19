@@ -182,8 +182,8 @@
 | changeBeforeCallback | onBeforeChange | 뎁스 변경<br>스팩 변경 |
 | changeAfterCallback | onAfterChange | 뎁스 변경<br>스팩 변경 |
 | inputEvents.focus | onFocus |  |
-| inputEvents.keydown | onKeydown |  |
 | inputEvents.blur | onBlur |  |
+| inputEvents.keydown | onKeyDown |  |
 
 * 변경 사용 예
 
