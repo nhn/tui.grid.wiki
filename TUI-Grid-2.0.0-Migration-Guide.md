@@ -50,14 +50,14 @@
 
 | 변경 전 | 변경 후 | 비고 |
 | ---- | ---- | --- |
-| isFixedRowHeight | rowHeight | 타입 변경 : `{number}` -> `'auto' | {number}`<br>스팩 변경 |
+| isFixedRowHeight | rowHeight | 타입 변경 : `{number}` -> `'auto' \| {number}` <br>스팩 변경 |
 | rowHeight | minRowHeight | 스팩 변경 |
-| isFixedHeight | bodyHeight | 타입 변경 : `{number}` -> `'auto' | 'fitToParent' | {number}`<br>스팩 변경 |
+| isFixedHeight | bodyHeight | 타입 변경 : `{number}` -> `'auto' \| 'fitToParent' \| {number}`<br>스팩 변경 |
 | bodyHeight | minBodyHeight | 스팩 변경 |
 | resizeHandle | heightResizable |  |
 | copyOption | copyOptions |  |
 | notUseSmartRendering | virtualScrolling | 스팩 변경 |
-| singleClickEdit | editingEvent | 타입 변경 : `{boolean}` -> `'dblclick'|'click'` |
+| singleClickEdit | editingEvent | 타입 변경 : `{boolean}` -> `'dblclick' \| 'click'` |
 | selectType & autoNumbering | rowHeaders | 타입 변경 : `{string}` & `{boolean}` -> `{array}`<br>스팩 변경 |
 
 * 변경 사용 예
@@ -131,7 +131,7 @@
 | isIgnore | ignored |  |
 | isSortable | sortable |  |
 | isEllipsis | ellipsis |  |
-| isFixedWidth | width | 타입 변경 : `{boolean}` -> `'auto' | {number}` <br>스팩 변경 |
+| isFixedWidth | width | 타입 변경 : `{boolean}` -> `'auto' \| {number}` <br>스팩 변경 |
 | width | minWidth | 스팩 변경 |
 | notUseHtmlEntity | useHtmlEntity |  |
 
