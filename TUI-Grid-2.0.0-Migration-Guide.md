@@ -367,7 +367,6 @@ createdRows=[ /*... */ ] // server request data
 | dblclickCell | dblclick |
 | mouseoverCell | mouseover |
 | mouseoutCell | mouseout |
-| mousedownCell | mousedown |
 
 ``` js
 grid.on('click', function(ev) {
