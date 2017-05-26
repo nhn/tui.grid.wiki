@@ -26,8 +26,8 @@ Now you can include the script files to your html page. If you download files th
 <script src="bower_components/underscore/underscore.js"></script>
 <script src="bower_components/backbone/backbone.js"></script>
 <script src="bower_components/tui-code-snippet/code-snippet.js"></script>
-<script src="bower_components/tui-component-pagination/dist/tui-pagination.js"></script>
-<script src="bower_components/tui-component-date-picker/dist/tui-datepicker.js"></script>
+<script src="bower_components/tui-component-pagination/dist/tui-component-pagination.js"></script>
+<script src="bower_components/tui-component-date-picker/dist/tui-component-datepicker.js"></script>
 <script src="bower_components/tui-grid/dist/grid.js"></script>
 ```
 
@@ -142,7 +142,7 @@ var grid = new tui.Grid({
 });
 
 // case 2 : using setData method
-grid.setRowList(gridData);
+grid.setData(gridData);
 ```
 
 The `data` option or the `setData()` method receives an array as a parameter, in which each element specifies a row data. The data is just a plain object. You can see that the properties of each row data matches the `name` properties of the column models, that is specified above.
