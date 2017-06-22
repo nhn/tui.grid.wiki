@@ -154,4 +154,4 @@ Then you can see the table of your data on your screen.
 
 ## Example Page
 
-You can see the basic example [here](https://nhnent.github.io/tui.grid/api/tutorial-example1.html).
+You can see the basic example [here](https://nhnent.github.io/tui.grid/api/tutorial-example01.html).
