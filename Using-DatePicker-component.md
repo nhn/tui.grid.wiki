@@ -68,4 +68,4 @@ Using the `options` property, you can set up options to be used to create a Date
 
 ## Example Page
 
-You can see the sample Grid using Date-Picker component [here](https://nhnent.github.io/tui.grid/api/tutorial-example08.html).
+You can see the sample Grid using Date-Picker component [here](https://nhnent.github.io/tui.grid/api/tutorial-example08-using-datepicker.html).
