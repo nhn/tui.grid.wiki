@@ -1,7 +1,7 @@
 The Toast-UI Grid provides the **summary** which is usually used to represent the summaries of each column, the Toast-UI Grid also provides useful options for that purpose.
 
 _* Caveat : 
-The `summary` option replaces the existing `footer` option and is the same as the `footer` option. And since version 2.5.0, the `footer` option has been deprecated._
+The `summary` replaces the existing `footer` option and is the same as the `footer`. And since version 2.5.0, the `footer` and `setFooterColumnContent()` has been deprecated._
 
 ## Summary options
 
