@@ -8,7 +8,7 @@ If you've installed the *bower*, run this command in the directory of your proje
 bower install tui-grid
 ```
 
-Also, you can download it using *npm* since version 2.3.0 or later. 
+Also, you can download it using the *npm* since version 2.3.0 or later. 
 
 ```
 npm install tui-grid
