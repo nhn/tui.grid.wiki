@@ -1,21 +1,30 @@
 ## Downloading Files
 
-The recommended way to download the **Toast-UI Grid** as a package is through the [bower](http://bower.io), which is a package manager for the front-end. If you've installed the *bower*, run this command in the directory of your project.
+The recommended way to download the **Toast-UI Grid** as a package is through a package manager for the front-end like the [bower](http://bower.io) or the [npm](https://www.npmjs.com/).
+
+If you've installed the *bower*, run this command in the directory of your project.
 
 ```
 bower install tui-grid
 ```
 
+Also, you can download it using *npm* since version 2.3.0 or later. 
+
+```
+npm install tui-grid
+```
+
 This downloads all necessary files for the **Toast-UI Grid**, including all dependencies.
 
-You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/master/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But you have to download all dependencies below manually as well.
+You can also download these files manually at the [dist directory](https://github.com/nhnent/tui.grid/tree/production/dist) or [releases page](https://github.com/nhnent/tui.grid/releases). But you have to download all dependencies below manually as well.
 
-- jquery ~1.8.3
-- underscore >= 1.5.0
-- backbone ~1.3.3
-- tui-code-snippet ~1.0.2
-- tui-component-pagination ~2.1.0 *(Optional. Required if you use pagination)*
-- tui-component-date-picker ~2.1.0 *(Optional. Required if you use date-picker)*
+- [jquery](https://jquery.com/) >=1.11.0
+- [underscore](http://underscorejs.org/) >=1.8.3
+- [backbone](http://backbonejs.org/) >=1.3.3
+- [tui-code-snippet](https://github.com/nhnent/tui.code-snippett) >=1.2.5
+- [tui-pagination](https://github.com/nhnent/tui.pagination) >=3.0.0 *(Optional. Required if you use pagination)*
+- [tui-date-picker](https://github.com/nhnent/tui.date-picker) >=3.0.0 *(Optional. Required if you use date-picker)*
+
 
 ## Including Files
 
@@ -25,16 +34,22 @@ Now you can include the script files to your html page. If you download files th
 <script src="bower_components/jquery/jquery.js"></script>
 <script src="bower_components/underscore/underscore.js"></script>
 <script src="bower_components/backbone/backbone.js"></script>
-<script src="bower_components/tui-code-snippet/code-snippet.js"></script>
-<script src="bower_components/tui-component-pagination/dist/tui-component-pagination.js"></script>
-<script src="bower_components/tui-component-date-picker/dist/tui-component-datepicker.js"></script>
-<script src="bower_components/tui-grid/dist/grid.js"></script>
+<script src="bower_components/tui-code-snippet/dist/tui-code-snippet.js"></script>
+<script src="bower_components/tui-pagination/dist/tui-pagination.js"></script>
+<script src="bower_components/tui-date-picker/dist/tui-date-picker.js"></script>
+<script src="bower_components/tui-grid/dist/tui-grid.js"></script>
 ```
 
 You need to include the CSS file as well.
 
 ```html
-<link rel="stylesheet" type="text/css" href="bower_components/tui-grid/dist/grid.css" />
+<link rel="stylesheet" type="text/css" href="bower_components/tui-grid/dist/tui-grid.css" />
+```
+
+Similarly, you can download and include files through the npm. In this case, the `bower_components` directory is replaced by `node_modules`.
+
+```html
+<script src="node_modules/tui-grid/dist/tui-grid.js"></script>
 ```
 
 There is one more thing to do. The Toast-UI Grid uses two images to display a loading-indicator and icons, `ani_loading.gif` and `icons.gif` respectively. In the CSS file, paths of these images are specified with the relative path `../images/`. If you place the images in the different paths, you should find and replace all paths of the images in the CSS file to the correct paths.
@@ -87,9 +102,9 @@ grid.setColumns([
 The `setColumns()` method receives an array as a parameter, in which each element specifies a column definition.
 The `name` property is only required, and it's used as a key of row data. The string value defined as the `title` property is shown in the column header. It's optional, but it would be better to set it because the column header will be empty without this value.
 
-You can specify the input type of the column using the `editOptions.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOption.type`. In addition, there are other options which can be used as a property of the `editOptions`. You can find the details about the `editOptions` at the [API page](https://nhnent.github.io/tui.grid/api).
+You can specify the input type of the column using the `editOptions.type` property. If not specified, the type will be a `normal`, which is plain text that is not editable. The `text` type uses an `input[type=text]` element to present the value of the cell. More types like `select`, `checkbox` can be used as an `editOptions.type`. In addition, there are other options which can be used as a property of the `editOptions`. You can find the details about the `editOptions` at the [API page](https://nhnent.github.io/tui.grid/api).
 
-You can also define the column models with a `columns` option when creating a `tui.Grid` instance.
+You can also define the column models with a `columns` option when creating the Grid instance.
 
 ```javascript
 var grid = new tui.Grid({
