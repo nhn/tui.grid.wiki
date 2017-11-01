@@ -56,7 +56,8 @@ There is one more thing to do. The Toast-UI Grid uses two images to display a lo
 
 ## Creating an Instance
 
-To use the **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like example below.
+To use the **Toast-UI Grid** in your page, you should create an instance of `tui.Grid` like example below. 
+This uses the Grid class as a namespace when you include the script files in your html page.
 
 ```javascript
 var grid = new tui.Grid({
@@ -68,7 +69,14 @@ var grid = new tui.Grid({
 });
 ```
 
-The `tui.Grid` class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must exist in advance when creating the instance.
+Beginning with version 2.3.0 or later, you can import the Grid class in the [CommonJS module format](https://webpack.github.io/docs/commonjs.html).
+
+```js
+var Grid = require('tui-grid');
+var grid = new Grid(...);
+```
+
+The Grid class receives an option object as a parameter, in which only `el` field is required. The value of `el` should be a jQuery object of the HTML element you want to use as a wrapper. As this does not create an HTML element automatically, the wrapper element must exist in advance when creating the instance.
 
 Another options like `data`, `virtualScrolling`, `editingEvent` are optional, and you can find more options in detail at the [API page](https://nhnent.github.io/tui.grid/api).
 
