@@ -106,7 +106,7 @@ var grid = new tui.Grid({
 Finally, you can set your data to the Grid using the `data` option or the `setData()` method.
 
 ```javascript
-var gridData = [
+var data = [
     {
         id: '10012',
         city: 'Seoul',
@@ -137,12 +137,12 @@ var gridData = [
 // case 1 : using data option
 var grid = new tui.Grid({
     el: $('#wrapper'),
-    data: gridData,
+    data: data,
     ...
 });
 
 // case 2 : using setData method
-grid.setData(gridData);
+grid.setData(data);
 ```
 
 The `data` option or the `setData()` method receives an array as a parameter, in which each element specifies a row data. The data is just a plain object. You can see that the properties of each row data matches the `name` properties of the column models, that is specified above.
