@@ -69,7 +69,7 @@ var grid = new tui.Grid({
 });
 ```
 
-Beginning with version 2.3.0 or later, you can import the Grid class in the [CommonJS module format](https://webpack.github.io/docs/commonjs.html).
+Beginning with version 2.3.0 or later, you can import the Grid class in the [CommonJS module format](https://webpack.js.org/api/module-methods/#commonjs).
 
 ```js
 var Grid = require('tui-grid');
