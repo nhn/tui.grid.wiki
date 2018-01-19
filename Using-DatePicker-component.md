@@ -15,7 +15,7 @@ Github repository of the [Date-Picker](https://github.com/nhnent/tui.date-picker
 
 ## Adding options to the `columns `
 
-To use a Date-Picker, you need to add the `component` option to the `columns`. This is all you need to do, since the Grid internally creates a instance of `tui-component-date-picker`, and controls it in response to user control. The option looks like below.
+To use a Date-Picker, you need to add the `component` option to the `columns`. This is all you need to do, since the Grid internally creates a instance of `tui-date-picker`, and controls it in response to user control. The option looks like below.
 
 ```javascript
 [
