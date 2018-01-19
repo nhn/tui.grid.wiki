@@ -17,7 +17,7 @@ The `use` method receives an option object as a parameter, which has properties 
 - **api**
     - **readData** `{string}` : URL to which the request for fetching data is sent
 
-There are also another properties available in this option, which you can find at the `module:addon/net` section of [the API page](http://nhnent.github.io/tui.grid/1.9.0/).
+There are also another properties available in this option, which you can find at the `module:addon/net` section of [the API page](http://nhnent.github.io/tui.grid/latest/).
 
 This is all thing you need to fetch data from the remote server. Then the `grid` instance sends the request to the URL, parses the response data, and displays them on the screen. The `readData` is a required property for using `Net` add-on, that is used when an instance is initialized or when data needs to be refreshed whenever pages change.
 
