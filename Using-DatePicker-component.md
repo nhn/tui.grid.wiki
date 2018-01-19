@@ -62,7 +62,7 @@ The `name` property indicates a name of the target component. You should set thi
 
 ### `component.options`
 
-Using the `options` property, you can set up options to be used to create a Date-Picker instance. The available options are `date`, `format` and `selectableRanges`. For more information, see the [Date-Picker API page](http://nhnent.github.io/tui.component.date-picker/latest). 
+Using the `options` property, you can set up options to be used to create a Date-Picker instance. The available options are `date`, `format` and `selectableRanges`. For more information, see the [Date-Picker API page](http://nhnent.github.io/tui.date-picker/latest). 
 
 *(Although there are much more options available for the Date-Picker component, other options are restricted as they might cause some integration issues.)*
 
