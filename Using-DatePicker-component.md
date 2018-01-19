@@ -7,7 +7,7 @@ The [Toast-UI Date-Picker](https://github.com/nhnent/tui.date-picker) component 
 Before using the Date-Picker, you need to include JS file into your page. If you downloaded the Grid through [Bower](http://bower.io), this file would be in the `bower_components` directory.
 
 ```html
-<script src="bower_components/tui-component-date-picker/dist/tui-datepicker.js"></script>
+<script src="bower_components/tui-date-picker/dist/tui-datepicker.js"></script>
 ```
 
 You can also download this file manually. For more information, see 
