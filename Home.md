@@ -3,7 +3,7 @@
 - [Getting Started](https://github.com/nhnent/tui.grid/blob/production/docs/getting-started.md)
 - [Complex columns](https://github.com/nhnent/tui.grid/blob/production/docs/complex-columns.md)
 - [Input types](https://github.com/nhnent/tui.grid/blob/production/docs/input-types.md)
-- [Relation between columns](https://github.com/nhnent/tui.grid/blob/production/docs/elation-between-columns.md)
+- [Relation between columns](https://github.com/nhnent/tui.grid/blob/production/docs/relation-between-columns.md)
 - [Applying Themes](https://github.com/nhnent/tui.grid/blob/production/docs/applying-themes.md)
 - [Using DatePicker component](https://github.com/nhnent/tui.grid/blob/production/docs/using-date-picker-component.md)
 - [Using Summary](https://github.com/nhnent/tui.grid/blob/production/docs/using-summary.md)
