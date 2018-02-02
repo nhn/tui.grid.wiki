@@ -17,7 +17,3 @@
 - [Commit Message Convention](https://github.com/nhnent/tui.grid/blob/production/docs/COMMIT_MESSAGE_CONVENTION.md)
 - [API & Examples](https://nhnent.github.io/tui.grid/api)
 - [v2.0.0 Migration Guide (Korean)](https://github.com/nhnent/tui.grid/blob/production/docs/v2.0.0-migration-guide-kor.md)
-
-## Etc.
-
-- [TUI Grid 2.0.0 Migration Guide (Korean)](https://github.com/nhnent/tui.grid/wiki/TUI-Grid-2.0.0-Migration-Guide)
